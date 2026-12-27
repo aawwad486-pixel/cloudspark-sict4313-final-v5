@@ -1,0 +1,20 @@
+
+digraph G {
+  rankdir=LR; nodesep=0.3; ranksep=0.65;
+  node [shape=circle, fontname="Helvetica", fontsize=9, style="filled", fillcolor="#eef3f9", color="#3b6ea5", width=0.8];
+  edge [color="#333333", arrowhead=vee];
+  n1 [label="1\nrequirements"];
+  n2 [label="2\nupload"];
+  n3 [label="3\nstorage +\nexecution"];
+  n4 [label="4\npreparation"];
+  n5 [label="5\nfour Spark\ntasks"];
+  n6 [label="6\ninterface"];
+  n7 [label="7\ncluster"];
+  n8 [label="8\nbenchmark"];
+  n9 [label="9\ntesting +\nreport"];
+  n1 -> n2 -> n3 -> n4 -> n5;
+  n3 -> n7;
+  n2 -> n6; n5 -> n6;
+  n5 -> n8; n7 -> n8;
+  n6 -> n9; n8 -> n9;
+}

@@ -1,0 +1,518 @@
+{
+  "job_type": "fpgrowth",
+  "dataset_id": null,
+  "status": "completed",
+  "started_at": "2026-12-24T08:42:17+0200",
+  "metrics": {
+    "algorithm": "FPGrowth (MLlib)",
+    "baskets": 33830,
+    "distinct_products": 4616,
+    "min_support": 0.02,
+    "min_confidence": 0.3,
+    "frequent_itemsets": 269,
+    "rules": 68,
+    "top_rules": [
+      {
+        "antecedent": [
+          "22697"
+        ],
+        "consequent": [
+          "22699"
+        ],
+        "antecedent_names": [
+          "22697 - GREEN REGENCY TEACUP AND SAUCER"
+        ],
+        "consequent_names": [
+          "22699 - ROSES REGENCY TEACUP AND SAUCER"
+        ],
+        "support": 0.022288,
+        "confidence": 0.7979,
+        "lift": 25.3212
+      },
+      {
+        "antecedent": [
+          "22699"
+        ],
+        "consequent": [
+          "22697"
+        ],
+        "antecedent_names": [
+          "22699 - ROSES REGENCY TEACUP AND SAUCER"
+        ],
+        "consequent_names": [
+          "22697 - GREEN REGENCY TEACUP AND SAUCER"
+        ],
+        "support": 0.022288,
+        "confidence": 0.7073,
+        "lift": 25.3212
+      },
+      {
+        "antecedent": [
+          "22727"
+        ],
+        "consequent": [
+          "22726"
+        ],
+        "antecedent_names": [
+          "22727 - ALARM CLOCK BAKELIKE RED"
+        ],
+        "consequent_names": [
+          "22726 - ALARM CLOCK BAKELIKE GREEN"
+        ],
+        "support": 0.020751,
+        "confidence": 0.6136,
+        "lift": 20.038
+      },
+      {
+        "antecedent": [
+          "22726"
+        ],
+        "consequent": [
+          "22727"
+        ],
+        "antecedent_names": [
+          "22726 - ALARM CLOCK BAKELIKE GREEN"
+        ],
+        "consequent_names": [
+          "22727 - ALARM CLOCK BAKELIKE RED"
+        ],
+        "support": 0.020751,
+        "confidence": 0.6776,
+        "lift": 20.038
+      },
+      {
+        "antecedent": [
+          "22356"
+        ],
+        "consequent": [
+          "20724"
+        ],
+        "antecedent_names": [
+          "22356 - CHARLOTTE BAG PINK POLKADOT"
+        ],
+        "consequent_names": [
+          "20724 - RED RETROSPOT CHARLOTTE BAG"
+        ],
+        "support": 0.02078,
+        "confidence": 0.6345,
+        "lift": 14.3574
+      },
+      {
+        "antecedent": [
+          "20724"
+        ],
+        "consequent": [
+          "22356"
+        ],
+        "antecedent_names": [
+          "20724 - RED RETROSPOT CHARLOTTE BAG"
+        ],
+        "consequent_names": [
+          "22356 - CHARLOTTE BAG PINK POLKADOT"
+        ],
+        "support": 0.02078,
+        "confidence": 0.4702,
+        "lift": 14.3574
+      },
+      {
+        "antecedent": [
+          "21231"
+        ],
+        "consequent": [
+          "21232"
+        ],
+        "antecedent_names": [
+          "21231 - SWEETHEART CERAMIC TRINKET BOX"
+        ],
+        "consequent_names": [
+          "21232 - STRAWBERRY CERAMIC TRINKET BOX"
+        ],
+        "support": 0.025333,
+        "confidence": 0.7331,
+        "lift": 13.164
+      },
+      {
+        "antecedent": [
+          "21232"
+        ],
+        "consequent": [
+          "21231"
+        ],
+        "antecedent_names": [
+          "21232 - STRAWBERRY CERAMIC TRINKET BOX"
+        ],
+        "consequent_names": [
+          "21231 - SWEETHEART CERAMIC TRINKET BOX"
+        ],
+        "support": 0.025333,
+        "confidence": 0.4549,
+        "lift": 13.164
+      },
+      {
+        "antecedent": [
+          "82494L"
+        ],
+        "consequent": [
+          "82482"
+        ],
+        "antecedent_names": [
+          "82494L - WOODEN FRAME ANTIQUE WHITE"
+        ],
+        "consequent_names": [
+          "82482 - WOODEN PICTURE FRAME WHITE FINISH"
+        ],
+        "support": 0.029353,
+        "confidence": 0.5613,
+        "lift": 11.5021
+      },
+      {
+        "antecedent": [
+          "82482"
+        ],
+        "consequent": [
+          "82494L"
+        ],
+        "antecedent_names": [
+          "82482 - WOODEN PICTURE FRAME WHITE FINISH"
+        ],
+        "consequent_names": [
+          "82494L - WOODEN FRAME ANTIQUE WHITE"
+        ],
+        "support": 0.029353,
+        "confidence": 0.6015,
+        "lift": 11.5021
+      },
+      {
+        "antecedent": [
+          "22086"
+        ],
+        "consequent": [
+          "22910"
+        ],
+        "antecedent_names": [
+          "22086 - PAPER CHAIN KIT 50'S CHRISTMAS"
+        ],
+        "consequent_names": [
+          "22910 - PAPER CHAIN KIT VINTAGE CHRISTMAS"
+        ],
+        "support": 0.020071,
+        "confidence": 0.4056,
+        "lift": 11.2108
+      },
+      {
+        "antecedent": [
+          "22910"
+        ],
+        "consequent": [
+          "22086"
+        ],
+        "antecedent_names": [
+          "22910 - PAPER CHAIN KIT VINTAGE CHRISTMAS"
+        ],
+        "consequent_names": [
+          "22086 - PAPER CHAIN KIT 50'S CHRISTMAS"
+        ],
+        "support": 0.020071,
+        "confidence": 0.5547,
+        "lift": 11.2108
+      },
+      {
+        "antecedent": [
+          "21754"
+        ],
+        "consequent": [
+          "21755"
+        ],
+        "antecedent_names": [
+          "21754 - HOME BUILDING BLOCK WORD"
+        ],
+        "consequent_names": [
+          "21755 - LOVE BUILDING BLOCK WORD"
+        ],
+        "support": 0.023234,
+        "confidence": 0.4304,
+        "lift": 9.8326
+      },
+      {
+        "antecedent": [
+          "21755"
+        ],
+        "consequent": [
+          "21754"
+        ],
+        "antecedent_names": [
+          "21755 - LOVE BUILDING BLOCK WORD"
+        ],
+        "consequent_names": [
+          "21754 - HOME BUILDING BLOCK WORD"
+        ],
+        "support": 0.023234,
+        "confidence": 0.5307,
+        "lift": 9.8326
+      },
+      {
+        "antecedent": [
+          "22470"
+        ],
+        "consequent": [
+          "22469"
+        ],
+        "antecedent_names": [
+          "22470 - HEART OF WICKER LARGE"
+        ],
+        "consequent_names": [
+          "22469 - HEART OF WICKER SMALL"
+        ],
+        "support": 0.025687,
+        "confidence": 0.4997,
+        "lift": 9.5564
+      },
+      {
+        "antecedent": [
+          "22469"
+        ],
+        "consequent": [
+          "22470"
+        ],
+        "antecedent_names": [
+          "22469 - HEART OF WICKER SMALL"
+        ],
+        "consequent_names": [
+          "22470 - HEART OF WICKER LARGE"
+        ],
+        "support": 0.025687,
+        "confidence": 0.4912,
+        "lift": 9.5564
+      },
+      {
+        "antecedent": [
+          "21977"
+        ],
+        "consequent": [
+          "84991"
+        ],
+        "antecedent_names": [
+          "21977 - PACK OF 60 PINK PAISLEY CAKE CASES"
+        ],
+        "consequent_names": [
+          "84991 - 60 TEATIME FAIRY CAKE CASES"
+        ],
+        "support": 0.021756,
+        "confidence": 0.4667,
+        "lift": 8.9505
+      },
+      {
+        "antecedent": [
+          "84991"
+        ],
+        "consequent": [
+          "21977"
+        ],
+        "antecedent_names": [
+          "84991 - 60 TEATIME FAIRY CAKE CASES"
+        ],
+        "consequent_names": [
+          "21977 - PACK OF 60 PINK PAISLEY CAKE CASES"
+        ],
+        "support": 0.021756,
+        "confidence": 0.4172,
+        "lift": 8.9505
+      },
+      {
+        "antecedent": [
+          "20726"
+        ],
+        "consequent": [
+          "20728"
+        ],
+        "antecedent_names": [
+          "20726 - LUNCH BAG WOODLAND"
+        ],
+        "consequent_names": [
+          "20728 - LUNCH BAG CARS BLUE"
+        ],
+        "support": 0.020426,
+        "confidence": 0.4368,
+        "lift": 8.2413
+      },
+      {
+        "antecedent": [
+          "20728"
+        ],
+        "consequent": [
+          "20726"
+        ],
+        "antecedent_names": [
+          "20728 - LUNCH BAG CARS BLUE"
+        ],
+        "consequent_names": [
+          "20726 - LUNCH BAG WOODLAND"
+        ],
+        "support": 0.020426,
+        "confidence": 0.3854,
+        "lift": 8.2413
+      }
+    ],
+    "top_products": [
+      {
+        "stock_code": "85123A",
+        "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+        "invoices": 4843,
+        "support": 0.1432
+      },
+      {
+        "stock_code": "22423",
+        "description": "REGENCY CAKESTAND 3 TIER",
+        "invoices": 3264,
+        "support": 0.0965
+      },
+      {
+        "stock_code": "85099B",
+        "description": "JUMBO BAG RED RETROSPOT",
+        "invoices": 3226,
+        "support": 0.0954
+      },
+      {
+        "stock_code": "84879",
+        "description": "ASSORTED COLOUR BIRD ORNAMENT",
+        "invoices": 2641,
+        "support": 0.0781
+      },
+      {
+        "stock_code": "20725",
+        "description": "LUNCH BAG RED RETROSPOT",
+        "invoices": 2578,
+        "support": 0.0762
+      },
+      {
+        "stock_code": "21212",
+        "description": "PACK OF 72 RETROSPOT CAKE CASES",
+        "invoices": 2507,
+        "support": 0.0741
+      },
+      {
+        "stock_code": "47566",
+        "description": "PARTY BUNTING",
+        "invoices": 2053,
+        "support": 0.0607
+      },
+      {
+        "stock_code": "22383",
+        "description": "LUNCH BAG SUKI  DESIGN",
+        "invoices": 2004,
+        "support": 0.0592
+      },
+      {
+        "stock_code": "20727",
+        "description": "LUNCH BAG  BLACK SKULL.",
+        "invoices": 1993,
+        "support": 0.0589
+      },
+      {
+        "stock_code": "22382",
+        "description": "LUNCH BAG SPACEBOY DESIGN",
+        "invoices": 1919,
+        "support": 0.0567
+      }
+    ],
+    "hyperparameters": {
+      "min_support": 0.02,
+      "min_confidence": 0.3
+    }
+  },
+  "preview": {
+    "columns": [
+      "antecedent",
+      "consequent",
+      "support",
+      "confidence",
+      "lift"
+    ],
+    "rows": [
+      {
+        "antecedent": "22697",
+        "consequent": "22699",
+        "support": 0.022288,
+        "confidence": 0.7979,
+        "lift": 25.3212
+      },
+      {
+        "antecedent": "22699",
+        "consequent": "22697",
+        "support": 0.022288,
+        "confidence": 0.7073,
+        "lift": 25.3212
+      },
+      {
+        "antecedent": "22727",
+        "consequent": "22726",
+        "support": 0.020751,
+        "confidence": 0.6136,
+        "lift": 20.038
+      },
+      {
+        "antecedent": "22726",
+        "consequent": "22727",
+        "support": 0.020751,
+        "confidence": 0.6776,
+        "lift": 20.038
+      },
+      {
+        "antecedent": "22356",
+        "consequent": "20724",
+        "support": 0.02078,
+        "confidence": 0.6345,
+        "lift": 14.3574
+      },
+      {
+        "antecedent": "20724",
+        "consequent": "22356",
+        "support": 0.02078,
+        "confidence": 0.4702,
+        "lift": 14.3574
+      },
+      {
+        "antecedent": "21231",
+        "consequent": "21232",
+        "support": 0.025333,
+        "confidence": 0.7331,
+        "lift": 13.164
+      },
+      {
+        "antecedent": "21232",
+        "consequent": "21231",
+        "support": 0.025333,
+        "confidence": 0.4549,
+        "lift": 13.164
+      },
+      {
+        "antecedent": "82494L",
+        "consequent": "82482",
+        "support": 0.029353,
+        "confidence": 0.5613,
+        "lift": 11.5021
+      },
+      {
+        "antecedent": "82482",
+        "consequent": "82494L",
+        "support": 0.029353,
+        "confidence": 0.6015,
+        "lift": 11.5021
+      }
+    ]
+  },
+  "outputs": {
+    "rules": "docs/results/out-fpgrowth/rules",
+    "frequent_itemsets": "docs/results/out-fpgrowth/frequent_itemsets"
+  },
+  "timings": {
+    "baskets": 12.456,
+    "fit": 19.099,
+    "describe": 2.83,
+    "write": 3.386
+  },
+  "app_id": "local-1798094538541",
+  "spark_master": "local[2]",
+  "wall_seconds": 39.517,
+  "finished_at": "2026-12-24T08:42:56+0200"
+}

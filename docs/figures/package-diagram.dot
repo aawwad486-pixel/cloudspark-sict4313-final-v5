@@ -1,0 +1,22 @@
+
+digraph G {
+  // Folders and files as they are in the repository. An arrow means "imports or starts".
+  rankdir=TB; nodesep=0.45; ranksep=0.5;
+  node [shape=folder, fontname="Helvetica", fontsize=11, style="filled", fillcolor="#eef3f9", color="#3b6ea5"];
+  edge [color="#3b6ea5", arrowhead=vee, fontname="Helvetica", fontsize=9];
+  subgraph cluster_app {
+    label="cloudspark/"; labeljust=l; fontname="Helvetica"; fontsize=11; color="#3b6ea5"; style=rounded;
+    web [label="web\napp.py, templates/, static/"];
+    run [label="runner\nrunner.py"];
+    jobs [label="jobs/\nrun_job, common, profiling, prep,\nsupervised, kmeans, fpgrowth, timeagg"];
+    core [label="core\nconfig, validate, storage, db, spark_session"];
+  }
+  scripts [label="scripts/\nprepare_dataset, run_pipeline,\nmake_figures, build_report"];
+  bench [label="bench/\nrun_bench, make_input, analyze (not run)\nfill_report (used for the 4.3 table)", style="filled,dashed", fillcolor="#f4f4f4", color="#8a8a8a", fontcolor="#555555"];
+  deploy [label="deployment files\nDockerfile, docker-compose.yml, cloud_demo.sh,\ncloud_run.py, start_cluster.sh (not run)", style="filled,dashed", fillcolor="#f4f4f4", color="#8a8a8a", fontcolor="#555555"];
+  web -> run; web -> core; web -> jobs [label=" job names,\n operation list"];
+  run -> jobs [label=" spark-submit", style=dashed]; run -> core; jobs -> core;
+  scripts -> run; scripts -> core;
+  bench -> run [color="#8a8a8a"]; bench -> core [color="#8a8a8a"]; bench -> jobs [color="#8a8a8a"];
+  deploy -> web [color="#8a8a8a", label=" starts"]; deploy -> bench [color="#8a8a8a", label=" starts"];
+}

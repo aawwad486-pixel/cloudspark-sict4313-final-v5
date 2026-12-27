@@ -1,0 +1,34 @@
+
+digraph G {
+  // Solid blue: ran for the report. Dashed grey: files are in the repository, never run.
+  rankdir=LR; nodesep=0.28; ranksep=0.55; compound=true;
+  fontname="Helvetica"; labeljust=l;
+  node [shape=box3d, fontname="Helvetica", fontsize=11, style="filled", fillcolor="#eef3f9", color="#3b6ea5"];
+  edge [fontname="Helvetica", fontsize=10, color="#333333"];
+  subgraph cluster_local {
+    label="RAN: one machine, local storage (task results and screenshots)"; fontsize=12; color="#3b6ea5"; penwidth=1.6;
+    lb [label="Browser", shape=component];
+    lf [label="Flask process\nport 8000"];
+    ls [label="Spark process\nPySpark 3.5.7, local[2]"];
+    ld [label="data/store, data/logs,\ndocs/results, cloudspark.db", shape=cylinder];
+    lp [label="run_pipeline.py\n(full-dataset runs, 3.4)", shape=component];
+    lb -> lf [label="HTTP"]; lf -> ls [label="spark-submit"]; ls -> ld; lf -> ld; lp -> ls [label="spark-submit"];
+  }
+  subgraph cluster_colab {
+    label="RAN: Google Colab (synthetic benchmark only, 4.3)"; fontsize=12; color="#3b6ea5"; penwidth=1.6;
+    cn [label="colab_benchmark.ipynb\n(no CloudSpark code)", shape=component];
+    cs [label="Spark 4.2.1\nlocal[*]"];
+    cr [label="runs_colab.csv", shape=note];
+    cn -> cs; cs -> cr;
+  }
+  subgraph cluster_compose {
+    label="NOT RUN: docker-compose.yml on one VM or Codespace"; fontsize=12; color="#8a8a8a"; style=dashed; fontcolor="#555555";
+    node [style="filled,dashed", fillcolor="#f4f4f4", color="#8a8a8a", fontcolor="#555555"];
+    edge [style=dashed, color="#8a8a8a", fontcolor="#555555"];
+    da [label="app\nFlask + Spark driver"];
+    dm [label="spark-master\nport 7077"];
+    dw [label="spark-worker x N\n1 core each, default 2"];
+    ds [label="minio\nS3 API, port 9000", shape=cylinder];
+    da -> dm [label="spark-submit"]; dm -> dw; dw -> ds [label="s3a://"]; da -> ds [label="boto3, s3a://", constraint=false];
+  }
+}

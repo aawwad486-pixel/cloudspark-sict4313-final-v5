@@ -1,0 +1,75 @@
+# A complete deployment on one VM or GitHub Codespace:
+#   - MinIO       : S3-compatible object storage (datasets and job outputs)
+#   - Spark master + N workers : a standalone Spark cluster, one container each
+#   - app         : the Flask web application, submitting jobs to the cluster
+#
+# Master, workers and app share one image, so Python, Spark and the S3 connector
+# have the same version everywhere.
+#
+#   docker compose build && SPARK_WORKERS=4 docker compose up -d
+x-image: &image
+  image: cloudspark:local
+
+services:
+  minio:
+    image: minio/minio:RELEASE.2025-04-22T22-12-26Z
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:-cloudspark}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:-cloudspark-secret}
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - minio-data:/data
+    restart: unless-stopped
+
+  spark-master:
+    <<: *image
+    pull_policy: never
+    hostname: spark-master
+    command: spark-class org.apache.spark.deploy.master.Master --host spark-master --port 7077 --webui-port 8080
+    depends_on:
+      app:
+        condition: service_started
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+
+  spark-worker:
+    <<: *image
+    pull_policy: never
+    command: spark-class org.apache.spark.deploy.worker.Worker --cores 1 --memory ${SPARK_WORKER_MEMORY:-1g} spark://spark-master:7077
+    depends_on:
+      - spark-master
+    deploy:
+      replicas: ${SPARK_WORKERS:-2}
+    restart: unless-stopped
+
+  app:
+    <<: *image
+    build: .
+    hostname: app
+    depends_on:
+      - minio
+    environment:
+      STORAGE_BACKEND: s3
+      S3_BUCKET: ${S3_BUCKET:-cloudspark}
+      S3_PREFIX: cloudspark
+      S3_ENDPOINT_URL: http://minio:9000
+      S3_ACCESS_KEY_ID: ${MINIO_ROOT_USER:-cloudspark}
+      S3_SECRET_ACCESS_KEY: ${MINIO_ROOT_PASSWORD:-cloudspark-secret}
+      S3_PATH_STYLE: "true"
+      SPARK_MASTER: spark://spark-master:7077
+      SPARK_DRIVER_MEMORY: ${SPARK_DRIVER_MEMORY:-1g}
+      SPARK_EXECUTOR_MEMORY: ${SPARK_EXECUTOR_MEMORY:-1g}
+      MAX_CONCURRENT_JOBS: "1"
+    ports:
+      - "8000:8000"
+    volumes:
+      - app-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  minio-data:
+  app-data:

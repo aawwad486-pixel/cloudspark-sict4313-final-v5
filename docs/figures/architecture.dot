@@ -1,0 +1,23 @@
+
+digraph G {
+  // Data flow of the runs in the report: one machine, local storage, Spark local[2].
+  rankdir=LR; nodesep=0.35; ranksep=0.65;
+  node [shape=box, fontname="Helvetica", fontsize=12, style="rounded,filled", fillcolor="#eef3f9", color="#3b6ea5"];
+  edge [fontname="Helvetica", fontsize=11, color="#333333"];
+  browser [label="Browser"];
+  flask [label="Flask application\napp.py + validate.py"];
+  runner [label="JobRunner\nworker thread"];
+  db [label="SQLite registry\ndata/cloudspark.db", shape=cylinder];
+  spark [label="spark-submit run_job.py\nmaster local[2]"];
+  store [label="Local storage\ndata/store", shape=cylinder];
+  logs [label="Log and result JSON\ndata/logs", shape=cylinder];
+  browser -> flask [label="HTTP", dir=both];
+  flask -> runner [label="submit"];
+  flask -> store [label="uploaded file"];
+  flask -> db [label="datasets"];
+  runner -> db [label="job state"];
+  runner -> spark [label="starts process"];
+  spark -> store [label="reads dataset,\nwrites Parquet", dir=both];
+  spark -> logs [label="writes"];
+  logs -> runner [label="metrics, errors", constraint=false];
+}

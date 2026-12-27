@@ -1,0 +1,14 @@
+
+digraph G {
+  rankdir=LR; splines=true; nodesep=0.35; ranksep=0.5;
+  node [shape=box, style="rounded,filled", fillcolor="#eef3f9", color="#3b6ea5", fontname="Helvetica", fontsize=11];
+  edge [color="#3b6ea5", fontname="Helvetica", fontsize=9];
+  req [label="Requirements\n(assignment brief)"];
+  plan [label="Plan\nincrement"];
+  design [label="Design"];
+  build [label="Build"];
+  test [label="Test\n(smoke + manual)"];
+  review [label="Working\nincrement"];
+  req -> plan -> design -> build -> test -> review;
+  review -> plan [label="next increment", style=dashed, constraint=false];
+}

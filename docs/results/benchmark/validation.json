@@ -1,0 +1,89 @@
+{
+  "source_csv": "docs/results/benchmark/runs_colab.csv",
+  "shape": "external",
+  "rows_read": 4,
+  "configurations": [
+    "1x (p=2)",
+    "2x (p=4)",
+    "4x (p=8)",
+    "8x (p=16)"
+  ],
+  "problems": [],
+  "records": [
+    {
+      "config": "1x (p=2)",
+      "partitions": "2",
+      "runs": 3,
+      "mean": 2.7296666666666667,
+      "std": 2.27256382381955,
+      "median": 1.666,
+      "min": 1.184,
+      "max": 5.339,
+      "stated_mean": 2.73,
+      "stated_std": 2.272,
+      "stated_speedup": 1.0,
+      "stated_efficiency": 1.0,
+      "speedup": 1.0,
+      "factor": 1,
+      "efficiency": 1.0
+    },
+    {
+      "config": "2x (p=4)",
+      "partitions": "4",
+      "runs": 3,
+      "mean": 1.3843333333333334,
+      "std": 0.19310446223050703,
+      "median": 1.377,
+      "min": 1.195,
+      "max": 1.581,
+      "stated_mean": 1.384,
+      "stated_std": 0.193,
+      "stated_speedup": 1.972,
+      "stated_efficiency": 0.986,
+      "speedup": 1.9718275945099926,
+      "factor": 2.0,
+      "efficiency": 0.9859137972549963
+    },
+    {
+      "config": "4x (p=8)",
+      "partitions": "8",
+      "runs": 3,
+      "mean": 1.5353333333333332,
+      "std": 0.6466446731655132,
+      "median": 1.166,
+      "min": 1.158,
+      "max": 2.282,
+      "stated_mean": 1.535,
+      "stated_std": 0.647,
+      "stated_speedup": 1.778,
+      "stated_efficiency": 0.445,
+      "speedup": 1.7778983933999133,
+      "factor": 4.0,
+      "efficiency": 0.4444745983499783
+    },
+    {
+      "config": "8x (p=16)",
+      "partitions": "16",
+      "runs": 3,
+      "mean": 1.4143333333333334,
+      "std": 0.06321655901212386,
+      "median": 1.384,
+      "min": 1.372,
+      "max": 1.487,
+      "stated_mean": 1.414,
+      "stated_std": 0.063,
+      "stated_speedup": 1.93,
+      "stated_efficiency": 0.241,
+      "speedup": 1.9300023568230025,
+      "factor": 8.0,
+      "efficiency": 0.2412502946028753
+    }
+  ],
+  "outputs": {
+    "table": "/home/claude/proj/docs/results/benchmark/table.md",
+    "charts": [
+      "/home/claude/proj/docs/results/benchmark/runtime.png",
+      "/home/claude/proj/docs/results/benchmark/speedup.png"
+    ]
+  }
+}

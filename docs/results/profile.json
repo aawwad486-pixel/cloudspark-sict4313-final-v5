@@ -1,0 +1,220 @@
+{
+  "job_type": "profile",
+  "dataset_id": null,
+  "status": "completed",
+  "started_at": "2026-12-24T08:37:43+0200",
+  "metrics": {
+    "rows": 1067371,
+    "columns": 8,
+    "column_names": [
+      "InvoiceNo",
+      "StockCode",
+      "Description",
+      "Quantity",
+      "InvoiceDate",
+      "UnitPrice",
+      "CustomerID",
+      "Country"
+    ],
+    "dtypes": {
+      "InvoiceNo": "string",
+      "StockCode": "string",
+      "Description": "string",
+      "Quantity": "int",
+      "InvoiceDate": "timestamp",
+      "UnitPrice": "double",
+      "CustomerID": "int",
+      "Country": "string"
+    },
+    "null_counts": {
+      "InvoiceNo": 0,
+      "StockCode": 0,
+      "Description": 4382,
+      "Quantity": 0,
+      "InvoiceDate": 0,
+      "UnitPrice": 0,
+      "CustomerID": 243007,
+      "Country": 0
+    },
+    "null_ratios": {
+      "InvoiceNo": 0.0,
+      "StockCode": 0.0,
+      "Description": 0.004105,
+      "Quantity": 0.0,
+      "InvoiceDate": 0.0,
+      "UnitPrice": 0.0,
+      "CustomerID": 0.227669,
+      "Country": 0.0
+    },
+    "distinct_counts": {
+      "InvoiceNo": 53628,
+      "StockCode": 5305,
+      "Description": 5655,
+      "Quantity": 1057,
+      "InvoiceDate": 47635,
+      "UnitPrice": 2807,
+      "CustomerID": 5942,
+      "Country": 43
+    },
+    "numeric_stats": {
+      "Quantity": {
+        "min": -80995,
+        "max": 80995,
+        "mean": 9.9389,
+        "median": 3.0,
+        "stddev": 172.7058
+      },
+      "UnitPrice": {
+        "min": -53594.36,
+        "max": 38970.0,
+        "mean": 4.6494,
+        "median": 2.1,
+        "stddev": 123.5531
+      },
+      "CustomerID": {
+        "min": 12346,
+        "max": 18287,
+        "mean": 15324.6385,
+        "median": 15164.0,
+        "stddev": 1697.4645
+      }
+    },
+    "duplicate_rows": 34335,
+    "time_span": {
+      "first": "2009-12-01 07:45:00",
+      "last": "2011-12-09 12:50:00"
+    },
+    "size_bytes": 94029888,
+    "size_human": "89.7 MB"
+  },
+  "preview": {
+    "columns": [
+      "InvoiceNo",
+      "StockCode",
+      "Description",
+      "Quantity",
+      "InvoiceDate",
+      "UnitPrice",
+      "CustomerID",
+      "Country"
+    ],
+    "rows": [
+      {
+        "InvoiceNo": "489434",
+        "StockCode": "85048",
+        "Description": "15CM CHRISTMAS GLASS BALL 20 LIGHTS",
+        "Quantity": 12,
+        "InvoiceDate": "2009-12-01 07:45:00",
+        "UnitPrice": 6.95,
+        "CustomerID": 13085,
+        "Country": "United Kingdom"
+      },
+      {
+        "InvoiceNo": "489434",
+        "StockCode": "79323P",
+        "Description": "PINK CHERRY LIGHTS",
+        "Quantity": 12,
+        "InvoiceDate": "2009-12-01 07:45:00",
+        "UnitPrice": 6.75,
+        "CustomerID": 13085,
+        "Country": "United Kingdom"
+      },
+      {
+        "InvoiceNo": "489434",
+        "StockCode": "79323W",
+        "Description": "WHITE CHERRY LIGHTS",
+        "Quantity": 12,
+        "InvoiceDate": "2009-12-01 07:45:00",
+        "UnitPrice": 6.75,
+        "CustomerID": 13085,
+        "Country": "United Kingdom"
+      },
+      {
+        "InvoiceNo": "489434",
+        "StockCode": "22041",
+        "Description": "\"RECORD FRAME 7\"\" SINGLE SIZE\"",
+        "Quantity": 48,
+        "InvoiceDate": "2009-12-01 07:45:00",
+        "UnitPrice": 2.1,
+        "CustomerID": 13085,
+        "Country": "United Kingdom"
+      },
+      {
+        "InvoiceNo": "489434",
+        "StockCode": "21232",
+        "Description": "STRAWBERRY CERAMIC TRINKET BOX",
+        "Quantity": 24,
+        "InvoiceDate": "2009-12-01 07:45:00",
+        "UnitPrice": 1.25,
+        "CustomerID": 13085,
+        "Country": "United Kingdom"
+      },
+      {
+        "InvoiceNo": "489434",
+        "StockCode": "22064",
+        "Description": "PINK DOUGHNUT TRINKET POT",
+        "Quantity": 24,
+        "InvoiceDate": "2009-12-01 07:45:00",
+        "UnitPrice": 1.65,
+        "CustomerID": 13085,
+        "Country": "United Kingdom"
+      },
+      {
+        "InvoiceNo": "489434",
+        "StockCode": "21871",
+        "Description": "SAVE THE PLANET MUG",
+        "Quantity": 24,
+        "InvoiceDate": "2009-12-01 07:45:00",
+        "UnitPrice": 1.25,
+        "CustomerID": 13085,
+        "Country": "United Kingdom"
+      },
+      {
+        "InvoiceNo": "489434",
+        "StockCode": "21523",
+        "Description": "FANCY FONT HOME SWEET HOME DOORMAT",
+        "Quantity": 10,
+        "InvoiceDate": "2009-12-01 07:45:00",
+        "UnitPrice": 5.95,
+        "CustomerID": 13085,
+        "Country": "United Kingdom"
+      },
+      {
+        "InvoiceNo": "489435",
+        "StockCode": "22350",
+        "Description": "CAT BOWL",
+        "Quantity": 12,
+        "InvoiceDate": "2009-12-01 07:46:00",
+        "UnitPrice": 2.55,
+        "CustomerID": 13085,
+        "Country": "United Kingdom"
+      },
+      {
+        "InvoiceNo": "489435",
+        "StockCode": "22349",
+        "Description": "DOG BOWL , CHASING BALL DESIGN",
+        "Quantity": 12,
+        "InvoiceDate": "2009-12-01 07:46:00",
+        "UnitPrice": 3.75,
+        "CustomerID": 13085,
+        "Country": "United Kingdom"
+      }
+    ]
+  },
+  "outputs": {
+    "profile": "docs/results/out-profile/profile.json"
+  },
+  "timings": {
+    "read": 5.226,
+    "count_rows": 2.324,
+    "null_counts": 2.123,
+    "distinct_counts": 8.82,
+    "numeric_stats": 3.139,
+    "duplicates": 3.892,
+    "preview": 0.11
+  },
+  "app_id": "local-1798094264781",
+  "spark_master": "local[2]",
+  "wall_seconds": 28.48,
+  "finished_at": "2026-12-24T08:38:12+0200"
+}

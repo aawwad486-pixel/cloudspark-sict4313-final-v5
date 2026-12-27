@@ -1,0 +1,3413 @@
+{
+  "job_type": "timeagg",
+  "dataset_id": null,
+  "status": "completed",
+  "started_at": "2026-12-24T08:38:18+0200",
+  "metrics": {
+    "algorithm": "Spark SQL aggregation",
+    "days": 604,
+    "months": 25,
+    "total_revenue": 17374252.41,
+    "total_orders": 36969,
+    "peak_day": {
+      "date": "2011-12-09",
+      "revenue": 184347.66
+    },
+    "peak_hour": {
+      "hour": 12,
+      "revenue": 2690583.5
+    },
+    "first_month_growth": -0.2433,
+    "monthly_series": [
+      {
+        "month": "2009-12",
+        "revenue": 683504.01,
+        "orders": 1512
+      },
+      {
+        "month": "2010-01",
+        "revenue": 555802.67,
+        "orders": 1011
+      },
+      {
+        "month": "2010-02",
+        "revenue": 504558.96,
+        "orders": 1104
+      },
+      {
+        "month": "2010-03",
+        "revenue": 696978.47,
+        "orders": 1524
+      },
+      {
+        "month": "2010-04",
+        "revenue": 591982.0,
+        "orders": 1329
+      },
+      {
+        "month": "2010-05",
+        "revenue": 597833.38,
+        "orders": 1377
+      },
+      {
+        "month": "2010-06",
+        "revenue": 636371.13,
+        "orders": 1497
+      },
+      {
+        "month": "2010-07",
+        "revenue": 589736.17,
+        "orders": 1381
+      },
+      {
+        "month": "2010-08",
+        "revenue": 602224.6,
+        "orders": 1293
+      },
+      {
+        "month": "2010-09",
+        "revenue": 829013.95,
+        "orders": 1689
+      },
+      {
+        "month": "2010-10",
+        "revenue": 1033112.01,
+        "orders": 2133
+      },
+      {
+        "month": "2010-11",
+        "revenue": 1166460.02,
+        "orders": 2587
+      },
+      {
+        "month": "2010-12",
+        "revenue": 570422.73,
+        "orders": 1400
+      },
+      {
+        "month": "2011-01",
+        "revenue": 568101.31,
+        "orders": 987
+      },
+      {
+        "month": "2011-02",
+        "revenue": 446084.92,
+        "orders": 997
+      },
+      {
+        "month": "2011-03",
+        "revenue": 594081.76,
+        "orders": 1321
+      },
+      {
+        "month": "2011-04",
+        "revenue": 468374.33,
+        "orders": 1149
+      },
+      {
+        "month": "2011-05",
+        "revenue": 677340.3,
+        "orders": 1555
+      },
+      {
+        "month": "2011-06",
+        "revenue": 660046.05,
+        "orders": 1393
+      },
+      {
+        "month": "2011-07",
+        "revenue": 598962.9,
+        "orders": 1331
+      },
+      {
+        "month": "2011-08",
+        "revenue": 644051.04,
+        "orders": 1280
+      },
+      {
+        "month": "2011-09",
+        "revenue": 950690.2,
+        "orders": 1755
+      },
+      {
+        "month": "2011-10",
+        "revenue": 1035642.45,
+        "orders": 1929
+      },
+      {
+        "month": "2011-11",
+        "revenue": 1155668.61,
+        "orders": 2657
+      },
+      {
+        "month": "2011-12",
+        "revenue": 517208.44,
+        "orders": 778
+      }
+    ],
+    "hourly_series": [
+      {
+        "hour": 6,
+        "revenue": 4.25,
+        "lines": 1
+      },
+      {
+        "hour": 7,
+        "revenue": 75745.57,
+        "lines": 1053
+      },
+      {
+        "hour": 8,
+        "revenue": 524612.55,
+        "lines": 15182
+      },
+      {
+        "hour": 9,
+        "revenue": 1484450.54,
+        "lines": 40980
+      },
+      {
+        "hour": 10,
+        "revenue": 2320711.44,
+        "lines": 72304
+      },
+      {
+        "hour": 11,
+        "revenue": 2235855.54,
+        "lines": 96844
+      },
+      {
+        "hour": 12,
+        "revenue": 2690583.5,
+        "lines": 138988
+      },
+      {
+        "hour": 13,
+        "revenue": 2346541.71,
+        "lines": 126948
+      },
+      {
+        "hour": 14,
+        "revenue": 1962016.16,
+        "lines": 106704
+      },
+      {
+        "hour": 15,
+        "revenue": 1839607.76,
+        "lines": 86142
+      },
+      {
+        "hour": 16,
+        "revenue": 1055274.69,
+        "lines": 51103
+      },
+      {
+        "hour": 17,
+        "revenue": 484477.63,
+        "lines": 26243
+      },
+      {
+        "hour": 18,
+        "revenue": 190860.29,
+        "lines": 7178
+      },
+      {
+        "hour": 19,
+        "revenue": 124825.77,
+        "lines": 7896
+      },
+      {
+        "hour": 20,
+        "revenue": 38685.0,
+        "lines": 1857
+      }
+    ],
+    "weekday_series": [
+      {
+        "weekday": 1,
+        "revenue": 1768654.2,
+        "orders": 4748
+      },
+      {
+        "weekday": 2,
+        "revenue": 2778201.57,
+        "orders": 5755
+      },
+      {
+        "weekday": 3,
+        "revenue": 3322830.14,
+        "orders": 6627
+      },
+      {
+        "weekday": 4,
+        "revenue": 3020506.85,
+        "orders": 6649
+      },
+      {
+        "weekday": 5,
+        "revenue": 3745783.43,
+        "orders": 7773
+      },
+      {
+        "weekday": 6,
+        "revenue": 2728473.17,
+        "orders": 5387
+      },
+      {
+        "weekday": 7,
+        "revenue": 9803.05,
+        "orders": 30
+      }
+    ],
+    "top_countries": [
+      {
+        "country": "United Kingdom",
+        "revenue": 14388683.07,
+        "orders": 33541
+      },
+      {
+        "country": "EIRE",
+        "revenue": 616570.54,
+        "orders": 567
+      },
+      {
+        "country": "Netherlands",
+        "revenue": 554038.09,
+        "orders": 228
+      },
+      {
+        "country": "Germany",
+        "revenue": 425019.71,
+        "orders": 789
+      },
+      {
+        "country": "France",
+        "revenue": 348768.96,
+        "orders": 614
+      },
+      {
+        "country": "Australia",
+        "revenue": 169283.46,
+        "orders": 95
+      },
+      {
+        "country": "Spain",
+        "revenue": 108332.49,
+        "orders": 154
+      },
+      {
+        "country": "Switzerland",
+        "revenue": 100061.94,
+        "orders": 90
+      },
+      {
+        "country": "Sweden",
+        "revenue": 91515.82,
+        "orders": 104
+      },
+      {
+        "country": "Denmark",
+        "revenue": 68580.69,
+        "orders": 43
+      }
+    ],
+    "daily_series": [
+      {
+        "date": "2009-12-01",
+        "revenue": 43894.87,
+        "orders": 98
+      },
+      {
+        "date": "2009-12-02",
+        "revenue": 52762.06,
+        "orders": 110
+      },
+      {
+        "date": "2009-12-03",
+        "revenue": 67413.62,
+        "orders": 122
+      },
+      {
+        "date": "2009-12-04",
+        "revenue": 33913.81,
+        "orders": 80
+      },
+      {
+        "date": "2009-12-05",
+        "revenue": 9803.05,
+        "orders": 30
+      },
+      {
+        "date": "2009-12-06",
+        "revenue": 24390.1,
+        "orders": 72
+      },
+      {
+        "date": "2009-12-07",
+        "revenue": 33002.49,
+        "orders": 94
+      },
+      {
+        "date": "2009-12-08",
+        "revenue": 44763.34,
+        "orders": 102
+      },
+      {
+        "date": "2009-12-09",
+        "revenue": 30763.17,
+        "orders": 77
+      },
+      {
+        "date": "2009-12-10",
+        "revenue": 38598.21,
+        "orders": 87
+      },
+      {
+        "date": "2009-12-11",
+        "revenue": 39204.17,
+        "orders": 65
+      },
+      {
+        "date": "2009-12-13",
+        "revenue": 21577.35,
+        "orders": 69
+      },
+      {
+        "date": "2009-12-14",
+        "revenue": 51245.16,
+        "orders": 80
+      },
+      {
+        "date": "2009-12-15",
+        "revenue": 46836.63,
+        "orders": 94
+      },
+      {
+        "date": "2009-12-16",
+        "revenue": 36927.3,
+        "orders": 90
+      },
+      {
+        "date": "2009-12-17",
+        "revenue": 29758.87,
+        "orders": 84
+      },
+      {
+        "date": "2009-12-18",
+        "revenue": 31562.72,
+        "orders": 61
+      },
+      {
+        "date": "2009-12-20",
+        "revenue": 11355.19,
+        "orders": 32
+      },
+      {
+        "date": "2009-12-21",
+        "revenue": 15549.64,
+        "orders": 31
+      },
+      {
+        "date": "2009-12-22",
+        "revenue": 10696.59,
+        "orders": 21
+      },
+      {
+        "date": "2009-12-23",
+        "revenue": 9485.67,
+        "orders": 13
+      },
+      {
+        "date": "2010-01-04",
+        "revenue": 13415.09,
+        "orders": 26
+      },
+      {
+        "date": "2010-01-05",
+        "revenue": 19051.19,
+        "orders": 33
+      },
+      {
+        "date": "2010-01-06",
+        "revenue": 8731.26,
+        "orders": 13
+      },
+      {
+        "date": "2010-01-07",
+        "revenue": 72989.38,
+        "orders": 45
+      },
+      {
+        "date": "2010-01-08",
+        "revenue": 30292.7,
+        "orders": 44
+      },
+      {
+        "date": "2010-01-10",
+        "revenue": 23157.33,
+        "orders": 31
+      },
+      {
+        "date": "2010-01-11",
+        "revenue": 19684.49,
+        "orders": 43
+      },
+      {
+        "date": "2010-01-12",
+        "revenue": 38833.58,
+        "orders": 36
+      },
+      {
+        "date": "2010-01-13",
+        "revenue": 12391.1,
+        "orders": 25
+      },
+      {
+        "date": "2010-01-14",
+        "revenue": 23721.64,
+        "orders": 55
+      },
+      {
+        "date": "2010-01-15",
+        "revenue": 13499.55,
+        "orders": 44
+      },
+      {
+        "date": "2010-01-17",
+        "revenue": 17363.25,
+        "orders": 39
+      },
+      {
+        "date": "2010-01-18",
+        "revenue": 12078.84,
+        "orders": 35
+      },
+      {
+        "date": "2010-01-19",
+        "revenue": 21892.79,
+        "orders": 45
+      },
+      {
+        "date": "2010-01-20",
+        "revenue": 13244.34,
+        "orders": 35
+      },
+      {
+        "date": "2010-01-21",
+        "revenue": 27359.23,
+        "orders": 48
+      },
+      {
+        "date": "2010-01-22",
+        "revenue": 29345.83,
+        "orders": 42
+      },
+      {
+        "date": "2010-01-24",
+        "revenue": 15552.32,
+        "orders": 49
+      },
+      {
+        "date": "2010-01-25",
+        "revenue": 18346.54,
+        "orders": 45
+      },
+      {
+        "date": "2010-01-26",
+        "revenue": 38570.37,
+        "orders": 81
+      },
+      {
+        "date": "2010-01-27",
+        "revenue": 23722.72,
+        "orders": 51
+      },
+      {
+        "date": "2010-01-28",
+        "revenue": 18914.83,
+        "orders": 53
+      },
+      {
+        "date": "2010-01-29",
+        "revenue": 25382.44,
+        "orders": 45
+      },
+      {
+        "date": "2010-01-31",
+        "revenue": 18261.86,
+        "orders": 48
+      },
+      {
+        "date": "2010-02-01",
+        "revenue": 16606.93,
+        "orders": 56
+      },
+      {
+        "date": "2010-02-02",
+        "revenue": 19532.03,
+        "orders": 41
+      },
+      {
+        "date": "2010-02-03",
+        "revenue": 17230.06,
+        "orders": 44
+      },
+      {
+        "date": "2010-02-04",
+        "revenue": 22486.01,
+        "orders": 62
+      },
+      {
+        "date": "2010-02-05",
+        "revenue": 19420.74,
+        "orders": 38
+      },
+      {
+        "date": "2010-02-07",
+        "revenue": 17023.92,
+        "orders": 29
+      },
+      {
+        "date": "2010-02-08",
+        "revenue": 13016.04,
+        "orders": 49
+      },
+      {
+        "date": "2010-02-09",
+        "revenue": 18398.26,
+        "orders": 51
+      },
+      {
+        "date": "2010-02-10",
+        "revenue": 6082.34,
+        "orders": 27
+      },
+      {
+        "date": "2010-02-11",
+        "revenue": 15061.87,
+        "orders": 54
+      },
+      {
+        "date": "2010-02-12",
+        "revenue": 9728.96,
+        "orders": 28
+      },
+      {
+        "date": "2010-02-14",
+        "revenue": 17772.19,
+        "orders": 45
+      },
+      {
+        "date": "2010-02-15",
+        "revenue": 42318.21,
+        "orders": 43
+      },
+      {
+        "date": "2010-02-16",
+        "revenue": 25669.01,
+        "orders": 58
+      },
+      {
+        "date": "2010-02-17",
+        "revenue": 26455.22,
+        "orders": 46
+      },
+      {
+        "date": "2010-02-18",
+        "revenue": 35737.24,
+        "orders": 62
+      },
+      {
+        "date": "2010-02-19",
+        "revenue": 18931.99,
+        "orders": 34
+      },
+      {
+        "date": "2010-02-21",
+        "revenue": 11394.73,
+        "orders": 37
+      },
+      {
+        "date": "2010-02-22",
+        "revenue": 26336.24,
+        "orders": 46
+      },
+      {
+        "date": "2010-02-23",
+        "revenue": 20840.01,
+        "orders": 44
+      },
+      {
+        "date": "2010-02-24",
+        "revenue": 30392.66,
+        "orders": 59
+      },
+      {
+        "date": "2010-02-25",
+        "revenue": 44604.16,
+        "orders": 66
+      },
+      {
+        "date": "2010-02-26",
+        "revenue": 12778.64,
+        "orders": 32
+      },
+      {
+        "date": "2010-02-28",
+        "revenue": 16741.49,
+        "orders": 53
+      },
+      {
+        "date": "2010-03-01",
+        "revenue": 23933.87,
+        "orders": 57
+      },
+      {
+        "date": "2010-03-02",
+        "revenue": 21667.8,
+        "orders": 52
+      },
+      {
+        "date": "2010-03-03",
+        "revenue": 31849.7,
+        "orders": 60
+      },
+      {
+        "date": "2010-03-04",
+        "revenue": 29966.35,
+        "orders": 73
+      },
+      {
+        "date": "2010-03-05",
+        "revenue": 25361.64,
+        "orders": 59
+      },
+      {
+        "date": "2010-03-07",
+        "revenue": 19034.6,
+        "orders": 50
+      },
+      {
+        "date": "2010-03-08",
+        "revenue": 26605.58,
+        "orders": 69
+      },
+      {
+        "date": "2010-03-09",
+        "revenue": 19665.69,
+        "orders": 53
+      },
+      {
+        "date": "2010-03-10",
+        "revenue": 22905.79,
+        "orders": 56
+      },
+      {
+        "date": "2010-03-11",
+        "revenue": 21537.09,
+        "orders": 46
+      },
+      {
+        "date": "2010-03-12",
+        "revenue": 19123.05,
+        "orders": 35
+      },
+      {
+        "date": "2010-03-14",
+        "revenue": 8947.9,
+        "orders": 24
+      },
+      {
+        "date": "2010-03-15",
+        "revenue": 20536.68,
+        "orders": 49
+      },
+      {
+        "date": "2010-03-16",
+        "revenue": 21048.78,
+        "orders": 43
+      },
+      {
+        "date": "2010-03-17",
+        "revenue": 29543.78,
+        "orders": 44
+      },
+      {
+        "date": "2010-03-18",
+        "revenue": 37570.75,
+        "orders": 81
+      },
+      {
+        "date": "2010-03-19",
+        "revenue": 35274.3,
+        "orders": 52
+      },
+      {
+        "date": "2010-03-21",
+        "revenue": 20485.48,
+        "orders": 55
+      },
+      {
+        "date": "2010-03-22",
+        "revenue": 21494.16,
+        "orders": 52
+      },
+      {
+        "date": "2010-03-23",
+        "revenue": 41826.29,
+        "orders": 65
+      },
+      {
+        "date": "2010-03-24",
+        "revenue": 25970.5,
+        "orders": 66
+      },
+      {
+        "date": "2010-03-25",
+        "revenue": 30503.38,
+        "orders": 75
+      },
+      {
+        "date": "2010-03-26",
+        "revenue": 29867.35,
+        "orders": 56
+      },
+      {
+        "date": "2010-03-28",
+        "revenue": 22402.0,
+        "orders": 59
+      },
+      {
+        "date": "2010-03-29",
+        "revenue": 31740.38,
+        "orders": 58
+      },
+      {
+        "date": "2010-03-30",
+        "revenue": 33524.51,
+        "orders": 68
+      },
+      {
+        "date": "2010-03-31",
+        "revenue": 24591.07,
+        "orders": 67
+      },
+      {
+        "date": "2010-04-01",
+        "revenue": 28646.66,
+        "orders": 74
+      },
+      {
+        "date": "2010-04-06",
+        "revenue": 17900.83,
+        "orders": 53
+      },
+      {
+        "date": "2010-04-07",
+        "revenue": 32146.75,
+        "orders": 59
+      },
+      {
+        "date": "2010-04-08",
+        "revenue": 39866.6,
+        "orders": 81
+      },
+      {
+        "date": "2010-04-09",
+        "revenue": 14668.53,
+        "orders": 35
+      },
+      {
+        "date": "2010-04-11",
+        "revenue": 19732.05,
+        "orders": 42
+      },
+      {
+        "date": "2010-04-12",
+        "revenue": 25912.47,
+        "orders": 44
+      },
+      {
+        "date": "2010-04-13",
+        "revenue": 25736.04,
+        "orders": 49
+      },
+      {
+        "date": "2010-04-14",
+        "revenue": 27054.25,
+        "orders": 43
+      },
+      {
+        "date": "2010-04-15",
+        "revenue": 19538.34,
+        "orders": 64
+      },
+      {
+        "date": "2010-04-16",
+        "revenue": 19363.82,
+        "orders": 38
+      },
+      {
+        "date": "2010-04-18",
+        "revenue": 23934.46,
+        "orders": 54
+      },
+      {
+        "date": "2010-04-19",
+        "revenue": 24561.04,
+        "orders": 61
+      },
+      {
+        "date": "2010-04-20",
+        "revenue": 21202.35,
+        "orders": 62
+      },
+      {
+        "date": "2010-04-21",
+        "revenue": 25873.86,
+        "orders": 60
+      },
+      {
+        "date": "2010-04-22",
+        "revenue": 35741.2,
+        "orders": 77
+      },
+      {
+        "date": "2010-04-23",
+        "revenue": 14969.64,
+        "orders": 52
+      },
+      {
+        "date": "2010-04-25",
+        "revenue": 16574.53,
+        "orders": 46
+      },
+      {
+        "date": "2010-04-26",
+        "revenue": 29734.03,
+        "orders": 73
+      },
+      {
+        "date": "2010-04-27",
+        "revenue": 43534.06,
+        "orders": 74
+      },
+      {
+        "date": "2010-04-28",
+        "revenue": 31181.87,
+        "orders": 70
+      },
+      {
+        "date": "2010-04-29",
+        "revenue": 29575.67,
+        "orders": 76
+      },
+      {
+        "date": "2010-04-30",
+        "revenue": 24532.95,
+        "orders": 42
+      },
+      {
+        "date": "2010-05-02",
+        "revenue": 12342.17,
+        "orders": 40
+      },
+      {
+        "date": "2010-05-04",
+        "revenue": 18945.33,
+        "orders": 48
+      },
+      {
+        "date": "2010-05-05",
+        "revenue": 23625.22,
+        "orders": 66
+      },
+      {
+        "date": "2010-05-06",
+        "revenue": 51704.13,
+        "orders": 76
+      },
+      {
+        "date": "2010-05-07",
+        "revenue": 31976.09,
+        "orders": 63
+      },
+      {
+        "date": "2010-05-09",
+        "revenue": 22852.06,
+        "orders": 62
+      },
+      {
+        "date": "2010-05-10",
+        "revenue": 26496.43,
+        "orders": 70
+      },
+      {
+        "date": "2010-05-11",
+        "revenue": 25201.04,
+        "orders": 62
+      },
+      {
+        "date": "2010-05-12",
+        "revenue": 29744.74,
+        "orders": 64
+      },
+      {
+        "date": "2010-05-13",
+        "revenue": 38966.0,
+        "orders": 64
+      },
+      {
+        "date": "2010-05-14",
+        "revenue": 16895.24,
+        "orders": 40
+      },
+      {
+        "date": "2010-05-16",
+        "revenue": 18370.09,
+        "orders": 44
+      },
+      {
+        "date": "2010-05-17",
+        "revenue": 23290.76,
+        "orders": 46
+      },
+      {
+        "date": "2010-05-18",
+        "revenue": 26164.58,
+        "orders": 60
+      },
+      {
+        "date": "2010-05-19",
+        "revenue": 16575.5,
+        "orders": 58
+      },
+      {
+        "date": "2010-05-20",
+        "revenue": 25331.44,
+        "orders": 66
+      },
+      {
+        "date": "2010-05-21",
+        "revenue": 22494.36,
+        "orders": 44
+      },
+      {
+        "date": "2010-05-23",
+        "revenue": 24824.93,
+        "orders": 48
+      },
+      {
+        "date": "2010-05-24",
+        "revenue": 33536.19,
+        "orders": 67
+      },
+      {
+        "date": "2010-05-25",
+        "revenue": 20415.92,
+        "orders": 57
+      },
+      {
+        "date": "2010-05-26",
+        "revenue": 29586.64,
+        "orders": 69
+      },
+      {
+        "date": "2010-05-27",
+        "revenue": 29221.67,
+        "orders": 83
+      },
+      {
+        "date": "2010-05-28",
+        "revenue": 18569.88,
+        "orders": 49
+      },
+      {
+        "date": "2010-05-30",
+        "revenue": 10702.97,
+        "orders": 31
+      },
+      {
+        "date": "2010-06-01",
+        "revenue": 13093.79,
+        "orders": 36
+      },
+      {
+        "date": "2010-06-02",
+        "revenue": 13714.76,
+        "orders": 42
+      },
+      {
+        "date": "2010-06-03",
+        "revenue": 26644.63,
+        "orders": 62
+      },
+      {
+        "date": "2010-06-04",
+        "revenue": 11447.73,
+        "orders": 34
+      },
+      {
+        "date": "2010-06-06",
+        "revenue": 25457.15,
+        "orders": 68
+      },
+      {
+        "date": "2010-06-07",
+        "revenue": 45523.11,
+        "orders": 99
+      },
+      {
+        "date": "2010-06-08",
+        "revenue": 48215.48,
+        "orders": 74
+      },
+      {
+        "date": "2010-06-09",
+        "revenue": 36508.94,
+        "orders": 63
+      },
+      {
+        "date": "2010-06-10",
+        "revenue": 18009.12,
+        "orders": 62
+      },
+      {
+        "date": "2010-06-11",
+        "revenue": 30835.29,
+        "orders": 74
+      },
+      {
+        "date": "2010-06-13",
+        "revenue": 21147.77,
+        "orders": 69
+      },
+      {
+        "date": "2010-06-14",
+        "revenue": 21317.37,
+        "orders": 51
+      },
+      {
+        "date": "2010-06-15",
+        "revenue": 26937.46,
+        "orders": 46
+      },
+      {
+        "date": "2010-06-16",
+        "revenue": 29229.94,
+        "orders": 77
+      },
+      {
+        "date": "2010-06-17",
+        "revenue": 22635.35,
+        "orders": 69
+      },
+      {
+        "date": "2010-06-18",
+        "revenue": 17788.69,
+        "orders": 47
+      },
+      {
+        "date": "2010-06-20",
+        "revenue": 9078.58,
+        "orders": 26
+      },
+      {
+        "date": "2010-06-21",
+        "revenue": 18116.21,
+        "orders": 43
+      },
+      {
+        "date": "2010-06-22",
+        "revenue": 12414.03,
+        "orders": 41
+      },
+      {
+        "date": "2010-06-23",
+        "revenue": 25098.24,
+        "orders": 61
+      },
+      {
+        "date": "2010-06-24",
+        "revenue": 17217.85,
+        "orders": 47
+      },
+      {
+        "date": "2010-06-25",
+        "revenue": 12371.59,
+        "orders": 40
+      },
+      {
+        "date": "2010-06-27",
+        "revenue": 18706.92,
+        "orders": 55
+      },
+      {
+        "date": "2010-06-28",
+        "revenue": 51132.78,
+        "orders": 68
+      },
+      {
+        "date": "2010-06-29",
+        "revenue": 32236.92,
+        "orders": 68
+      },
+      {
+        "date": "2010-06-30",
+        "revenue": 31491.43,
+        "orders": 75
+      },
+      {
+        "date": "2010-07-01",
+        "revenue": 28830.02,
+        "orders": 81
+      },
+      {
+        "date": "2010-07-02",
+        "revenue": 16726.13,
+        "orders": 44
+      },
+      {
+        "date": "2010-07-04",
+        "revenue": 10376.29,
+        "orders": 21
+      },
+      {
+        "date": "2010-07-05",
+        "revenue": 30963.57,
+        "orders": 81
+      },
+      {
+        "date": "2010-07-06",
+        "revenue": 19917.28,
+        "orders": 54
+      },
+      {
+        "date": "2010-07-07",
+        "revenue": 24902.95,
+        "orders": 60
+      },
+      {
+        "date": "2010-07-08",
+        "revenue": 19973.45,
+        "orders": 65
+      },
+      {
+        "date": "2010-07-09",
+        "revenue": 33408.64,
+        "orders": 25
+      },
+      {
+        "date": "2010-07-11",
+        "revenue": 7609.23,
+        "orders": 26
+      },
+      {
+        "date": "2010-07-12",
+        "revenue": 16101.17,
+        "orders": 47
+      },
+      {
+        "date": "2010-07-13",
+        "revenue": 17419.12,
+        "orders": 49
+      },
+      {
+        "date": "2010-07-14",
+        "revenue": 19418.63,
+        "orders": 52
+      },
+      {
+        "date": "2010-07-15",
+        "revenue": 55836.91,
+        "orders": 78
+      },
+      {
+        "date": "2010-07-16",
+        "revenue": 21137.76,
+        "orders": 62
+      },
+      {
+        "date": "2010-07-18",
+        "revenue": 14581.99,
+        "orders": 39
+      },
+      {
+        "date": "2010-07-19",
+        "revenue": 28611.56,
+        "orders": 56
+      },
+      {
+        "date": "2010-07-20",
+        "revenue": 23124.39,
+        "orders": 54
+      },
+      {
+        "date": "2010-07-21",
+        "revenue": 19142.73,
+        "orders": 46
+      },
+      {
+        "date": "2010-07-22",
+        "revenue": 21620.39,
+        "orders": 61
+      },
+      {
+        "date": "2010-07-23",
+        "revenue": 23886.33,
+        "orders": 38
+      },
+      {
+        "date": "2010-07-25",
+        "revenue": 17230.6,
+        "orders": 54
+      },
+      {
+        "date": "2010-07-26",
+        "revenue": 20232.85,
+        "orders": 52
+      },
+      {
+        "date": "2010-07-27",
+        "revenue": 28265.86,
+        "orders": 64
+      },
+      {
+        "date": "2010-07-28",
+        "revenue": 23252.72,
+        "orders": 63
+      },
+      {
+        "date": "2010-07-29",
+        "revenue": 32801.91,
+        "orders": 65
+      },
+      {
+        "date": "2010-07-30",
+        "revenue": 14363.69,
+        "orders": 44
+      },
+      {
+        "date": "2010-08-01",
+        "revenue": 30637.95,
+        "orders": 32
+      },
+      {
+        "date": "2010-08-02",
+        "revenue": 26124.16,
+        "orders": 57
+      },
+      {
+        "date": "2010-08-03",
+        "revenue": 22362.79,
+        "orders": 50
+      },
+      {
+        "date": "2010-08-04",
+        "revenue": 17555.5,
+        "orders": 49
+      },
+      {
+        "date": "2010-08-05",
+        "revenue": 23145.06,
+        "orders": 51
+      },
+      {
+        "date": "2010-08-06",
+        "revenue": 14728.15,
+        "orders": 34
+      },
+      {
+        "date": "2010-08-08",
+        "revenue": 13950.71,
+        "orders": 43
+      },
+      {
+        "date": "2010-08-09",
+        "revenue": 31336.59,
+        "orders": 49
+      },
+      {
+        "date": "2010-08-10",
+        "revenue": 28209.74,
+        "orders": 39
+      },
+      {
+        "date": "2010-08-11",
+        "revenue": 18629.86,
+        "orders": 39
+      },
+      {
+        "date": "2010-08-12",
+        "revenue": 26031.28,
+        "orders": 71
+      },
+      {
+        "date": "2010-08-13",
+        "revenue": 15150.14,
+        "orders": 40
+      },
+      {
+        "date": "2010-08-15",
+        "revenue": 20484.46,
+        "orders": 56
+      },
+      {
+        "date": "2010-08-16",
+        "revenue": 14270.74,
+        "orders": 34
+      },
+      {
+        "date": "2010-08-17",
+        "revenue": 28802.52,
+        "orders": 44
+      },
+      {
+        "date": "2010-08-18",
+        "revenue": 35122.52,
+        "orders": 55
+      },
+      {
+        "date": "2010-08-19",
+        "revenue": 30663.35,
+        "orders": 67
+      },
+      {
+        "date": "2010-08-20",
+        "revenue": 23250.77,
+        "orders": 56
+      },
+      {
+        "date": "2010-08-22",
+        "revenue": 22677.01,
+        "orders": 60
+      },
+      {
+        "date": "2010-08-23",
+        "revenue": 20655.35,
+        "orders": 44
+      },
+      {
+        "date": "2010-08-24",
+        "revenue": 26577.16,
+        "orders": 60
+      },
+      {
+        "date": "2010-08-25",
+        "revenue": 30466.76,
+        "orders": 69
+      },
+      {
+        "date": "2010-08-26",
+        "revenue": 31964.34,
+        "orders": 70
+      },
+      {
+        "date": "2010-08-27",
+        "revenue": 12166.64,
+        "orders": 31
+      },
+      {
+        "date": "2010-08-29",
+        "revenue": 14449.3,
+        "orders": 39
+      },
+      {
+        "date": "2010-08-31",
+        "revenue": 22811.75,
+        "orders": 54
+      },
+      {
+        "date": "2010-09-01",
+        "revenue": 20351.36,
+        "orders": 37
+      },
+      {
+        "date": "2010-09-02",
+        "revenue": 33430.57,
+        "orders": 87
+      },
+      {
+        "date": "2010-09-03",
+        "revenue": 34739.16,
+        "orders": 54
+      },
+      {
+        "date": "2010-09-05",
+        "revenue": 12286.71,
+        "orders": 35
+      },
+      {
+        "date": "2010-09-06",
+        "revenue": 23717.79,
+        "orders": 49
+      },
+      {
+        "date": "2010-09-07",
+        "revenue": 24397.45,
+        "orders": 49
+      },
+      {
+        "date": "2010-09-08",
+        "revenue": 16175.22,
+        "orders": 48
+      },
+      {
+        "date": "2010-09-09",
+        "revenue": 23526.38,
+        "orders": 63
+      },
+      {
+        "date": "2010-09-10",
+        "revenue": 15988.35,
+        "orders": 43
+      },
+      {
+        "date": "2010-09-12",
+        "revenue": 15528.75,
+        "orders": 48
+      },
+      {
+        "date": "2010-09-13",
+        "revenue": 32892.16,
+        "orders": 66
+      },
+      {
+        "date": "2010-09-14",
+        "revenue": 19705.02,
+        "orders": 62
+      },
+      {
+        "date": "2010-09-15",
+        "revenue": 33812.4,
+        "orders": 65
+      },
+      {
+        "date": "2010-09-16",
+        "revenue": 27099.27,
+        "orders": 65
+      },
+      {
+        "date": "2010-09-17",
+        "revenue": 19486.54,
+        "orders": 45
+      },
+      {
+        "date": "2010-09-19",
+        "revenue": 22783.53,
+        "orders": 57
+      },
+      {
+        "date": "2010-09-20",
+        "revenue": 38563.96,
+        "orders": 72
+      },
+      {
+        "date": "2010-09-21",
+        "revenue": 54698.89,
+        "orders": 100
+      },
+      {
+        "date": "2010-09-22",
+        "revenue": 27208.8,
+        "orders": 70
+      },
+      {
+        "date": "2010-09-23",
+        "revenue": 34305.1,
+        "orders": 81
+      },
+      {
+        "date": "2010-09-24",
+        "revenue": 47106.39,
+        "orders": 55
+      },
+      {
+        "date": "2010-09-26",
+        "revenue": 21703.9,
+        "orders": 63
+      },
+      {
+        "date": "2010-09-27",
+        "revenue": 115172.24,
+        "orders": 90
+      },
+      {
+        "date": "2010-09-28",
+        "revenue": 40015.41,
+        "orders": 109
+      },
+      {
+        "date": "2010-09-29",
+        "revenue": 36740.03,
+        "orders": 95
+      },
+      {
+        "date": "2010-09-30",
+        "revenue": 37578.57,
+        "orders": 81
+      },
+      {
+        "date": "2010-10-01",
+        "revenue": 34550.89,
+        "orders": 64
+      },
+      {
+        "date": "2010-10-03",
+        "revenue": 38335.52,
+        "orders": 75
+      },
+      {
+        "date": "2010-10-04",
+        "revenue": 34956.56,
+        "orders": 76
+      },
+      {
+        "date": "2010-10-05",
+        "revenue": 55108.91,
+        "orders": 116
+      },
+      {
+        "date": "2010-10-06",
+        "revenue": 30355.01,
+        "orders": 59
+      },
+      {
+        "date": "2010-10-07",
+        "revenue": 47610.92,
+        "orders": 112
+      },
+      {
+        "date": "2010-10-08",
+        "revenue": 51836.73,
+        "orders": 65
+      },
+      {
+        "date": "2010-10-10",
+        "revenue": 23139.31,
+        "orders": 67
+      },
+      {
+        "date": "2010-10-11",
+        "revenue": 39962.9,
+        "orders": 85
+      },
+      {
+        "date": "2010-10-12",
+        "revenue": 46566.35,
+        "orders": 104
+      },
+      {
+        "date": "2010-10-13",
+        "revenue": 51564.7,
+        "orders": 81
+      },
+      {
+        "date": "2010-10-14",
+        "revenue": 86945.13,
+        "orders": 96
+      },
+      {
+        "date": "2010-10-15",
+        "revenue": 42398.82,
+        "orders": 95
+      },
+      {
+        "date": "2010-10-17",
+        "revenue": 31176.14,
+        "orders": 70
+      },
+      {
+        "date": "2010-10-18",
+        "revenue": 36591.44,
+        "orders": 97
+      },
+      {
+        "date": "2010-10-19",
+        "revenue": 46577.64,
+        "orders": 73
+      },
+      {
+        "date": "2010-10-20",
+        "revenue": 43387.26,
+        "orders": 103
+      },
+      {
+        "date": "2010-10-21",
+        "revenue": 32847.8,
+        "orders": 89
+      },
+      {
+        "date": "2010-10-22",
+        "revenue": 32843.94,
+        "orders": 77
+      },
+      {
+        "date": "2010-10-24",
+        "revenue": 28634.59,
+        "orders": 82
+      },
+      {
+        "date": "2010-10-25",
+        "revenue": 27945.06,
+        "orders": 69
+      },
+      {
+        "date": "2010-10-26",
+        "revenue": 42545.95,
+        "orders": 98
+      },
+      {
+        "date": "2010-10-27",
+        "revenue": 30480.55,
+        "orders": 70
+      },
+      {
+        "date": "2010-10-28",
+        "revenue": 30701.3,
+        "orders": 57
+      },
+      {
+        "date": "2010-10-29",
+        "revenue": 36100.95,
+        "orders": 71
+      },
+      {
+        "date": "2010-10-31",
+        "revenue": 29947.64,
+        "orders": 82
+      },
+      {
+        "date": "2010-11-01",
+        "revenue": 20730.24,
+        "orders": 52
+      },
+      {
+        "date": "2010-11-02",
+        "revenue": 42866.91,
+        "orders": 86
+      },
+      {
+        "date": "2010-11-03",
+        "revenue": 42870.87,
+        "orders": 86
+      },
+      {
+        "date": "2010-11-04",
+        "revenue": 83876.12,
+        "orders": 126
+      },
+      {
+        "date": "2010-11-05",
+        "revenue": 40907.93,
+        "orders": 65
+      },
+      {
+        "date": "2010-11-07",
+        "revenue": 31345.79,
+        "orders": 81
+      },
+      {
+        "date": "2010-11-08",
+        "revenue": 32303.99,
+        "orders": 76
+      },
+      {
+        "date": "2010-11-09",
+        "revenue": 53013.21,
+        "orders": 113
+      },
+      {
+        "date": "2010-11-10",
+        "revenue": 73575.93,
+        "orders": 127
+      },
+      {
+        "date": "2010-11-11",
+        "revenue": 59712.61,
+        "orders": 119
+      },
+      {
+        "date": "2010-11-12",
+        "revenue": 36167.25,
+        "orders": 99
+      },
+      {
+        "date": "2010-11-14",
+        "revenue": 27934.71,
+        "orders": 86
+      },
+      {
+        "date": "2010-11-15",
+        "revenue": 42964.04,
+        "orders": 98
+      },
+      {
+        "date": "2010-11-16",
+        "revenue": 63788.84,
+        "orders": 106
+      },
+      {
+        "date": "2010-11-17",
+        "revenue": 45726.74,
+        "orders": 113
+      },
+      {
+        "date": "2010-11-18",
+        "revenue": 37074.97,
+        "orders": 96
+      },
+      {
+        "date": "2010-11-19",
+        "revenue": 39999.42,
+        "orders": 100
+      },
+      {
+        "date": "2010-11-21",
+        "revenue": 32056.05,
+        "orders": 96
+      },
+      {
+        "date": "2010-11-22",
+        "revenue": 31724.88,
+        "orders": 89
+      },
+      {
+        "date": "2010-11-23",
+        "revenue": 49805.35,
+        "orders": 128
+      },
+      {
+        "date": "2010-11-24",
+        "revenue": 41138.6,
+        "orders": 117
+      },
+      {
+        "date": "2010-11-25",
+        "revenue": 67870.96,
+        "orders": 146
+      },
+      {
+        "date": "2010-11-26",
+        "revenue": 28828.04,
+        "orders": 78
+      },
+      {
+        "date": "2010-11-28",
+        "revenue": 27125.16,
+        "orders": 90
+      },
+      {
+        "date": "2010-11-29",
+        "revenue": 63245.18,
+        "orders": 98
+      },
+      {
+        "date": "2010-11-30",
+        "revenue": 49806.23,
+        "orders": 116
+      },
+      {
+        "date": "2010-12-01",
+        "revenue": 46192.49,
+        "orders": 121
+      },
+      {
+        "date": "2010-12-02",
+        "revenue": 47197.57,
+        "orders": 137
+      },
+      {
+        "date": "2010-12-03",
+        "revenue": 23876.63,
+        "orders": 57
+      },
+      {
+        "date": "2010-12-05",
+        "revenue": 31361.28,
+        "orders": 87
+      },
+      {
+        "date": "2010-12-06",
+        "revenue": 31009.33,
+        "orders": 94
+      },
+      {
+        "date": "2010-12-07",
+        "revenue": 53730.96,
+        "orders": 71
+      },
+      {
+        "date": "2010-12-08",
+        "revenue": 39094.2,
+        "orders": 111
+      },
+      {
+        "date": "2010-12-09",
+        "revenue": 38193.91,
+        "orders": 98
+      },
+      {
+        "date": "2010-12-10",
+        "revenue": 33488.38,
+        "orders": 72
+      },
+      {
+        "date": "2010-12-12",
+        "revenue": 17102.35,
+        "orders": 43
+      },
+      {
+        "date": "2010-12-13",
+        "revenue": 27578.34,
+        "orders": 64
+      },
+      {
+        "date": "2010-12-14",
+        "revenue": 29235.13,
+        "orders": 81
+      },
+      {
+        "date": "2010-12-15",
+        "revenue": 30251.47,
+        "orders": 70
+      },
+      {
+        "date": "2010-12-16",
+        "revenue": 48791.87,
+        "orders": 113
+      },
+      {
+        "date": "2010-12-17",
+        "revenue": 19966.36,
+        "orders": 55
+      },
+      {
+        "date": "2010-12-19",
+        "revenue": 7292.95,
+        "orders": 18
+      },
+      {
+        "date": "2010-12-20",
+        "revenue": 19599.06,
+        "orders": 50
+      },
+      {
+        "date": "2010-12-21",
+        "revenue": 15929.16,
+        "orders": 27
+      },
+      {
+        "date": "2010-12-22",
+        "revenue": 4886.52,
+        "orders": 14
+      },
+      {
+        "date": "2010-12-23",
+        "revenue": 5644.77,
+        "orders": 17
+      },
+      {
+        "date": "2011-01-04",
+        "revenue": 12105.11,
+        "orders": 35
+      },
+      {
+        "date": "2011-01-05",
+        "revenue": 28799.43,
+        "orders": 48
+      },
+      {
+        "date": "2011-01-06",
+        "revenue": 34343.79,
+        "orders": 46
+      },
+      {
+        "date": "2011-01-07",
+        "revenue": 23797.79,
+        "orders": 47
+      },
+      {
+        "date": "2011-01-09",
+        "revenue": 15590.68,
+        "orders": 48
+      },
+      {
+        "date": "2011-01-10",
+        "revenue": 15330.83,
+        "orders": 34
+      },
+      {
+        "date": "2011-01-11",
+        "revenue": 60243.73,
+        "orders": 53
+      },
+      {
+        "date": "2011-01-12",
+        "revenue": 17124.74,
+        "orders": 42
+      },
+      {
+        "date": "2011-01-13",
+        "revenue": 15159.46,
+        "orders": 41
+      },
+      {
+        "date": "2011-01-14",
+        "revenue": 39509.7,
+        "orders": 38
+      },
+      {
+        "date": "2011-01-16",
+        "revenue": 6976.39,
+        "orders": 25
+      },
+      {
+        "date": "2011-01-17",
+        "revenue": 16527.05,
+        "orders": 46
+      },
+      {
+        "date": "2011-01-18",
+        "revenue": 87559.21,
+        "orders": 32
+      },
+      {
+        "date": "2011-01-19",
+        "revenue": 21586.78,
+        "orders": 33
+      },
+      {
+        "date": "2011-01-20",
+        "revenue": 15197.08,
+        "orders": 34
+      },
+      {
+        "date": "2011-01-21",
+        "revenue": 24276.01,
+        "orders": 34
+      },
+      {
+        "date": "2011-01-23",
+        "revenue": 10306.1,
+        "orders": 27
+      },
+      {
+        "date": "2011-01-24",
+        "revenue": 17601.87,
+        "orders": 44
+      },
+      {
+        "date": "2011-01-25",
+        "revenue": 23994.38,
+        "orders": 59
+      },
+      {
+        "date": "2011-01-26",
+        "revenue": 17424.45,
+        "orders": 53
+      },
+      {
+        "date": "2011-01-27",
+        "revenue": 22050.49,
+        "orders": 50
+      },
+      {
+        "date": "2011-01-28",
+        "revenue": 17247.2,
+        "orders": 37
+      },
+      {
+        "date": "2011-01-30",
+        "revenue": 6542.61,
+        "orders": 24
+      },
+      {
+        "date": "2011-01-31",
+        "revenue": 18806.43,
+        "orders": 57
+      },
+      {
+        "date": "2011-02-01",
+        "revenue": 26358.7,
+        "orders": 58
+      },
+      {
+        "date": "2011-02-02",
+        "revenue": 17091.15,
+        "orders": 56
+      },
+      {
+        "date": "2011-02-03",
+        "revenue": 22171.9,
+        "orders": 45
+      },
+      {
+        "date": "2011-02-04",
+        "revenue": 18087.96,
+        "orders": 45
+      },
+      {
+        "date": "2011-02-06",
+        "revenue": 3439.67,
+        "orders": 11
+      },
+      {
+        "date": "2011-02-07",
+        "revenue": 23382.97,
+        "orders": 38
+      },
+      {
+        "date": "2011-02-08",
+        "revenue": 14153.34,
+        "orders": 38
+      },
+      {
+        "date": "2011-02-09",
+        "revenue": 11910.83,
+        "orders": 23
+      },
+      {
+        "date": "2011-02-10",
+        "revenue": 14155.36,
+        "orders": 40
+      },
+      {
+        "date": "2011-02-11",
+        "revenue": 18579.96,
+        "orders": 38
+      },
+      {
+        "date": "2011-02-13",
+        "revenue": 5645.48,
+        "orders": 20
+      },
+      {
+        "date": "2011-02-14",
+        "revenue": 22999.39,
+        "orders": 36
+      },
+      {
+        "date": "2011-02-15",
+        "revenue": 37750.62,
+        "orders": 53
+      },
+      {
+        "date": "2011-02-16",
+        "revenue": 23413.97,
+        "orders": 62
+      },
+      {
+        "date": "2011-02-17",
+        "revenue": 17659.64,
+        "orders": 55
+      },
+      {
+        "date": "2011-02-18",
+        "revenue": 14438.73,
+        "orders": 35
+      },
+      {
+        "date": "2011-02-20",
+        "revenue": 9437.8,
+        "orders": 26
+      },
+      {
+        "date": "2011-02-21",
+        "revenue": 32724.38,
+        "orders": 33
+      },
+      {
+        "date": "2011-02-22",
+        "revenue": 29116.63,
+        "orders": 50
+      },
+      {
+        "date": "2011-02-23",
+        "revenue": 19315.97,
+        "orders": 53
+      },
+      {
+        "date": "2011-02-24",
+        "revenue": 21463.94,
+        "orders": 53
+      },
+      {
+        "date": "2011-02-25",
+        "revenue": 18377.14,
+        "orders": 45
+      },
+      {
+        "date": "2011-02-27",
+        "revenue": 9382.71,
+        "orders": 33
+      },
+      {
+        "date": "2011-02-28",
+        "revenue": 15026.68,
+        "orders": 51
+      },
+      {
+        "date": "2011-03-01",
+        "revenue": 23621.59,
+        "orders": 56
+      },
+      {
+        "date": "2011-03-02",
+        "revenue": 18666.14,
+        "orders": 42
+      },
+      {
+        "date": "2011-03-03",
+        "revenue": 32818.19,
+        "orders": 47
+      },
+      {
+        "date": "2011-03-04",
+        "revenue": 17302.55,
+        "orders": 45
+      },
+      {
+        "date": "2011-03-06",
+        "revenue": 9951.67,
+        "orders": 26
+      },
+      {
+        "date": "2011-03-07",
+        "revenue": 20247.85,
+        "orders": 58
+      },
+      {
+        "date": "2011-03-08",
+        "revenue": 22184.11,
+        "orders": 44
+      },
+      {
+        "date": "2011-03-09",
+        "revenue": 20320.23,
+        "orders": 51
+      },
+      {
+        "date": "2011-03-10",
+        "revenue": 24429.77,
+        "orders": 52
+      },
+      {
+        "date": "2011-03-11",
+        "revenue": 20894.75,
+        "orders": 48
+      },
+      {
+        "date": "2011-03-13",
+        "revenue": 4117.22,
+        "orders": 16
+      },
+      {
+        "date": "2011-03-14",
+        "revenue": 25866.33,
+        "orders": 48
+      },
+      {
+        "date": "2011-03-15",
+        "revenue": 14896.28,
+        "orders": 41
+      },
+      {
+        "date": "2011-03-16",
+        "revenue": 21715.11,
+        "orders": 50
+      },
+      {
+        "date": "2011-03-17",
+        "revenue": 31976.51,
+        "orders": 56
+      },
+      {
+        "date": "2011-03-18",
+        "revenue": 23334.6,
+        "orders": 52
+      },
+      {
+        "date": "2011-03-20",
+        "revenue": 19880.99,
+        "orders": 57
+      },
+      {
+        "date": "2011-03-21",
+        "revenue": 16020.1,
+        "orders": 48
+      },
+      {
+        "date": "2011-03-22",
+        "revenue": 19016.94,
+        "orders": 41
+      },
+      {
+        "date": "2011-03-23",
+        "revenue": 21566.02,
+        "orders": 59
+      },
+      {
+        "date": "2011-03-24",
+        "revenue": 36496.79,
+        "orders": 68
+      },
+      {
+        "date": "2011-03-25",
+        "revenue": 27271.1,
+        "orders": 52
+      },
+      {
+        "date": "2011-03-27",
+        "revenue": 9189.77,
+        "orders": 31
+      },
+      {
+        "date": "2011-03-28",
+        "revenue": 19961.67,
+        "orders": 58
+      },
+      {
+        "date": "2011-03-29",
+        "revenue": 37190.52,
+        "orders": 50
+      },
+      {
+        "date": "2011-03-30",
+        "revenue": 29523.85,
+        "orders": 66
+      },
+      {
+        "date": "2011-03-31",
+        "revenue": 25621.11,
+        "orders": 59
+      },
+      {
+        "date": "2011-04-01",
+        "revenue": 24487.9,
+        "orders": 68
+      },
+      {
+        "date": "2011-04-03",
+        "revenue": 6872.53,
+        "orders": 19
+      },
+      {
+        "date": "2011-04-04",
+        "revenue": 28998.01,
+        "orders": 54
+      },
+      {
+        "date": "2011-04-05",
+        "revenue": 28667.42,
+        "orders": 46
+      },
+      {
+        "date": "2011-04-06",
+        "revenue": 12698.32,
+        "orders": 37
+      },
+      {
+        "date": "2011-04-07",
+        "revenue": 16780.32,
+        "orders": 61
+      },
+      {
+        "date": "2011-04-08",
+        "revenue": 22673.91,
+        "orders": 65
+      },
+      {
+        "date": "2011-04-10",
+        "revenue": 9879.75,
+        "orders": 32
+      },
+      {
+        "date": "2011-04-11",
+        "revenue": 20179.7,
+        "orders": 59
+      },
+      {
+        "date": "2011-04-12",
+        "revenue": 23988.6,
+        "orders": 60
+      },
+      {
+        "date": "2011-04-13",
+        "revenue": 24450.27,
+        "orders": 60
+      },
+      {
+        "date": "2011-04-14",
+        "revenue": 35682.73,
+        "orders": 82
+      },
+      {
+        "date": "2011-04-15",
+        "revenue": 17999.18,
+        "orders": 41
+      },
+      {
+        "date": "2011-04-17",
+        "revenue": 12630.34,
+        "orders": 42
+      },
+      {
+        "date": "2011-04-18",
+        "revenue": 43671.37,
+        "orders": 62
+      },
+      {
+        "date": "2011-04-19",
+        "revenue": 18811.19,
+        "orders": 53
+      },
+      {
+        "date": "2011-04-20",
+        "revenue": 25715.8,
+        "orders": 62
+      },
+      {
+        "date": "2011-04-21",
+        "revenue": 27771.04,
+        "orders": 71
+      },
+      {
+        "date": "2011-04-26",
+        "revenue": 21536.86,
+        "orders": 59
+      },
+      {
+        "date": "2011-04-27",
+        "revenue": 23566.91,
+        "orders": 61
+      },
+      {
+        "date": "2011-04-28",
+        "revenue": 21312.18,
+        "orders": 55
+      },
+      {
+        "date": "2011-05-01",
+        "revenue": 6958.11,
+        "orders": 18
+      },
+      {
+        "date": "2011-05-03",
+        "revenue": 28877.21,
+        "orders": 59
+      },
+      {
+        "date": "2011-05-04",
+        "revenue": 27509.81,
+        "orders": 62
+      },
+      {
+        "date": "2011-05-05",
+        "revenue": 25191.79,
+        "orders": 82
+      },
+      {
+        "date": "2011-05-06",
+        "revenue": 30783.33,
+        "orders": 77
+      },
+      {
+        "date": "2011-05-08",
+        "revenue": 18731.98,
+        "orders": 63
+      },
+      {
+        "date": "2011-05-09",
+        "revenue": 21608.16,
+        "orders": 63
+      },
+      {
+        "date": "2011-05-10",
+        "revenue": 29807.25,
+        "orders": 70
+      },
+      {
+        "date": "2011-05-11",
+        "revenue": 31848.3,
+        "orders": 73
+      },
+      {
+        "date": "2011-05-12",
+        "revenue": 59827.74,
+        "orders": 84
+      },
+      {
+        "date": "2011-05-13",
+        "revenue": 25815.72,
+        "orders": 67
+      },
+      {
+        "date": "2011-05-15",
+        "revenue": 9667.15,
+        "orders": 30
+      },
+      {
+        "date": "2011-05-16",
+        "revenue": 35706.7,
+        "orders": 64
+      },
+      {
+        "date": "2011-05-17",
+        "revenue": 46361.09,
+        "orders": 72
+      },
+      {
+        "date": "2011-05-18",
+        "revenue": 32775.69,
+        "orders": 71
+      },
+      {
+        "date": "2011-05-19",
+        "revenue": 31521.87,
+        "orders": 92
+      },
+      {
+        "date": "2011-05-20",
+        "revenue": 25351.44,
+        "orders": 69
+      },
+      {
+        "date": "2011-05-22",
+        "revenue": 24087.15,
+        "orders": 61
+      },
+      {
+        "date": "2011-05-23",
+        "revenue": 31232.53,
+        "orders": 64
+      },
+      {
+        "date": "2011-05-24",
+        "revenue": 32460.83,
+        "orders": 62
+      },
+      {
+        "date": "2011-05-25",
+        "revenue": 21870.71,
+        "orders": 60
+      },
+      {
+        "date": "2011-05-26",
+        "revenue": 32764.38,
+        "orders": 61
+      },
+      {
+        "date": "2011-05-27",
+        "revenue": 21109.22,
+        "orders": 56
+      },
+      {
+        "date": "2011-05-29",
+        "revenue": 7338.94,
+        "orders": 24
+      },
+      {
+        "date": "2011-05-31",
+        "revenue": 18133.2,
+        "orders": 51
+      },
+      {
+        "date": "2011-06-01",
+        "revenue": 15380.39,
+        "orders": 37
+      },
+      {
+        "date": "2011-06-02",
+        "revenue": 28078.91,
+        "orders": 42
+      },
+      {
+        "date": "2011-06-03",
+        "revenue": 15024.11,
+        "orders": 41
+      },
+      {
+        "date": "2011-06-05",
+        "revenue": 25423.76,
+        "orders": 67
+      },
+      {
+        "date": "2011-06-06",
+        "revenue": 16269.03,
+        "orders": 56
+      },
+      {
+        "date": "2011-06-07",
+        "revenue": 33807.85,
+        "orders": 71
+      },
+      {
+        "date": "2011-06-08",
+        "revenue": 30122.23,
+        "orders": 82
+      },
+      {
+        "date": "2011-06-09",
+        "revenue": 42862.8,
+        "orders": 82
+      },
+      {
+        "date": "2011-06-10",
+        "revenue": 58245.12,
+        "orders": 44
+      },
+      {
+        "date": "2011-06-12",
+        "revenue": 12397.09,
+        "orders": 38
+      },
+      {
+        "date": "2011-06-13",
+        "revenue": 19696.66,
+        "orders": 52
+      },
+      {
+        "date": "2011-06-14",
+        "revenue": 33324.49,
+        "orders": 52
+      },
+      {
+        "date": "2011-06-15",
+        "revenue": 44954.18,
+        "orders": 50
+      },
+      {
+        "date": "2011-06-16",
+        "revenue": 32252.1,
+        "orders": 81
+      },
+      {
+        "date": "2011-06-17",
+        "revenue": 19053.53,
+        "orders": 46
+      },
+      {
+        "date": "2011-06-19",
+        "revenue": 22421.48,
+        "orders": 60
+      },
+      {
+        "date": "2011-06-20",
+        "revenue": 26110.99,
+        "orders": 59
+      },
+      {
+        "date": "2011-06-21",
+        "revenue": 19827.91,
+        "orders": 48
+      },
+      {
+        "date": "2011-06-22",
+        "revenue": 21143.75,
+        "orders": 57
+      },
+      {
+        "date": "2011-06-23",
+        "revenue": 22469.62,
+        "orders": 69
+      },
+      {
+        "date": "2011-06-24",
+        "revenue": 16016.04,
+        "orders": 45
+      },
+      {
+        "date": "2011-06-26",
+        "revenue": 7032.36,
+        "orders": 26
+      },
+      {
+        "date": "2011-06-27",
+        "revenue": 13381.75,
+        "orders": 35
+      },
+      {
+        "date": "2011-06-28",
+        "revenue": 30470.88,
+        "orders": 49
+      },
+      {
+        "date": "2011-06-29",
+        "revenue": 12569.78,
+        "orders": 39
+      },
+      {
+        "date": "2011-06-30",
+        "revenue": 41709.24,
+        "orders": 65
+      },
+      {
+        "date": "2011-07-01",
+        "revenue": 12146.44,
+        "orders": 42
+      },
+      {
+        "date": "2011-07-03",
+        "revenue": 5972.73,
+        "orders": 25
+      },
+      {
+        "date": "2011-07-04",
+        "revenue": 30941.37,
+        "orders": 37
+      },
+      {
+        "date": "2011-07-05",
+        "revenue": 25988.51,
+        "orders": 64
+      },
+      {
+        "date": "2011-07-06",
+        "revenue": 22934.22,
+        "orders": 66
+      },
+      {
+        "date": "2011-07-07",
+        "revenue": 27860.38,
+        "orders": 73
+      },
+      {
+        "date": "2011-07-08",
+        "revenue": 17538.5,
+        "orders": 46
+      },
+      {
+        "date": "2011-07-10",
+        "revenue": 5959.54,
+        "orders": 24
+      },
+      {
+        "date": "2011-07-11",
+        "revenue": 20008.83,
+        "orders": 48
+      },
+      {
+        "date": "2011-07-12",
+        "revenue": 17938.49,
+        "orders": 45
+      },
+      {
+        "date": "2011-07-13",
+        "revenue": 19411.52,
+        "orders": 56
+      },
+      {
+        "date": "2011-07-14",
+        "revenue": 31979.04,
+        "orders": 69
+      },
+      {
+        "date": "2011-07-15",
+        "revenue": 11814.7,
+        "orders": 37
+      },
+      {
+        "date": "2011-07-17",
+        "revenue": 16926.15,
+        "orders": 50
+      },
+      {
+        "date": "2011-07-18",
+        "revenue": 22001.63,
+        "orders": 46
+      },
+      {
+        "date": "2011-07-19",
+        "revenue": 46583.01,
+        "orders": 62
+      },
+      {
+        "date": "2011-07-20",
+        "revenue": 27021.06,
+        "orders": 53
+      },
+      {
+        "date": "2011-07-21",
+        "revenue": 30271.94,
+        "orders": 70
+      },
+      {
+        "date": "2011-07-22",
+        "revenue": 14628.88,
+        "orders": 37
+      },
+      {
+        "date": "2011-07-24",
+        "revenue": 26777.92,
+        "orders": 57
+      },
+      {
+        "date": "2011-07-25",
+        "revenue": 19676.55,
+        "orders": 53
+      },
+      {
+        "date": "2011-07-26",
+        "revenue": 17284.3,
+        "orders": 46
+      },
+      {
+        "date": "2011-07-27",
+        "revenue": 22846.13,
+        "orders": 44
+      },
+      {
+        "date": "2011-07-28",
+        "revenue": 54171.95,
+        "orders": 78
+      },
+      {
+        "date": "2011-07-29",
+        "revenue": 17166.75,
+        "orders": 62
+      },
+      {
+        "date": "2011-07-31",
+        "revenue": 33112.36,
+        "orders": 41
+      },
+      {
+        "date": "2011-08-01",
+        "revenue": 19778.12,
+        "orders": 39
+      },
+      {
+        "date": "2011-08-02",
+        "revenue": 20272.0,
+        "orders": 41
+      },
+      {
+        "date": "2011-08-03",
+        "revenue": 26572.83,
+        "orders": 62
+      },
+      {
+        "date": "2011-08-04",
+        "revenue": 62074.19,
+        "orders": 79
+      },
+      {
+        "date": "2011-08-05",
+        "revenue": 19703.95,
+        "orders": 52
+      },
+      {
+        "date": "2011-08-07",
+        "revenue": 7541.91,
+        "orders": 29
+      },
+      {
+        "date": "2011-08-08",
+        "revenue": 19743.98,
+        "orders": 38
+      },
+      {
+        "date": "2011-08-09",
+        "revenue": 25949.92,
+        "orders": 40
+      },
+      {
+        "date": "2011-08-10",
+        "revenue": 19853.41,
+        "orders": 43
+      },
+      {
+        "date": "2011-08-11",
+        "revenue": 54325.27,
+        "orders": 64
+      },
+      {
+        "date": "2011-08-12",
+        "revenue": 17970.17,
+        "orders": 46
+      },
+      {
+        "date": "2011-08-14",
+        "revenue": 5701.87,
+        "orders": 25
+      },
+      {
+        "date": "2011-08-15",
+        "revenue": 17235.95,
+        "orders": 48
+      },
+      {
+        "date": "2011-08-16",
+        "revenue": 16072.71,
+        "orders": 50
+      },
+      {
+        "date": "2011-08-17",
+        "revenue": 48554.44,
+        "orders": 51
+      },
+      {
+        "date": "2011-08-18",
+        "revenue": 54034.98,
+        "orders": 67
+      },
+      {
+        "date": "2011-08-19",
+        "revenue": 17326.07,
+        "orders": 55
+      },
+      {
+        "date": "2011-08-21",
+        "revenue": 14410.25,
+        "orders": 38
+      },
+      {
+        "date": "2011-08-22",
+        "revenue": 29617.26,
+        "orders": 63
+      },
+      {
+        "date": "2011-08-23",
+        "revenue": 22384.02,
+        "orders": 60
+      },
+      {
+        "date": "2011-08-24",
+        "revenue": 38371.37,
+        "orders": 72
+      },
+      {
+        "date": "2011-08-25",
+        "revenue": 22441.26,
+        "orders": 72
+      },
+      {
+        "date": "2011-08-26",
+        "revenue": 24095.49,
+        "orders": 44
+      },
+      {
+        "date": "2011-08-28",
+        "revenue": 10686.56,
+        "orders": 37
+      },
+      {
+        "date": "2011-08-30",
+        "revenue": 8805.17,
+        "orders": 23
+      },
+      {
+        "date": "2011-08-31",
+        "revenue": 20527.89,
+        "orders": 42
+      },
+      {
+        "date": "2011-09-01",
+        "revenue": 37358.62,
+        "orders": 76
+      },
+      {
+        "date": "2011-09-02",
+        "revenue": 30203.86,
+        "orders": 64
+      },
+      {
+        "date": "2011-09-04",
+        "revenue": 16930.43,
+        "orders": 49
+      },
+      {
+        "date": "2011-09-05",
+        "revenue": 35439.91,
+        "orders": 67
+      },
+      {
+        "date": "2011-09-06",
+        "revenue": 25466.97,
+        "orders": 61
+      },
+      {
+        "date": "2011-09-07",
+        "revenue": 21967.42,
+        "orders": 46
+      },
+      {
+        "date": "2011-09-08",
+        "revenue": 23048.38,
+        "orders": 72
+      },
+      {
+        "date": "2011-09-09",
+        "revenue": 25082.86,
+        "orders": 58
+      },
+      {
+        "date": "2011-09-11",
+        "revenue": 35206.92,
+        "orders": 75
+      },
+      {
+        "date": "2011-09-12",
+        "revenue": 27777.36,
+        "orders": 67
+      },
+      {
+        "date": "2011-09-13",
+        "revenue": 48116.5,
+        "orders": 63
+      },
+      {
+        "date": "2011-09-14",
+        "revenue": 22013.75,
+        "orders": 65
+      },
+      {
+        "date": "2011-09-15",
+        "revenue": 71926.69,
+        "orders": 79
+      },
+      {
+        "date": "2011-09-16",
+        "revenue": 23245.03,
+        "orders": 46
+      },
+      {
+        "date": "2011-09-18",
+        "revenue": 15639.55,
+        "orders": 27
+      },
+      {
+        "date": "2011-09-19",
+        "revenue": 46588.21,
+        "orders": 69
+      },
+      {
+        "date": "2011-09-20",
+        "revenue": 103377.68,
+        "orders": 67
+      },
+      {
+        "date": "2011-09-21",
+        "revenue": 38472.1,
+        "orders": 67
+      },
+      {
+        "date": "2011-09-22",
+        "revenue": 57734.98,
+        "orders": 111
+      },
+      {
+        "date": "2011-09-23",
+        "revenue": 31753.75,
+        "orders": 58
+      },
+      {
+        "date": "2011-09-25",
+        "revenue": 31164.78,
+        "orders": 75
+      },
+      {
+        "date": "2011-09-26",
+        "revenue": 29265.51,
+        "orders": 65
+      },
+      {
+        "date": "2011-09-27",
+        "revenue": 29212.32,
+        "orders": 75
+      },
+      {
+        "date": "2011-09-28",
+        "revenue": 39001.91,
+        "orders": 80
+      },
+      {
+        "date": "2011-09-29",
+        "revenue": 44671.27,
+        "orders": 103
+      },
+      {
+        "date": "2011-09-30",
+        "revenue": 40023.44,
+        "orders": 70
+      },
+      {
+        "date": "2011-10-02",
+        "revenue": 11479.98,
+        "orders": 34
+      },
+      {
+        "date": "2011-10-03",
+        "revenue": 62143.07,
+        "orders": 65
+      },
+      {
+        "date": "2011-10-04",
+        "revenue": 38532.09,
+        "orders": 74
+      },
+      {
+        "date": "2011-10-05",
+        "revenue": 73975.57,
+        "orders": 94
+      },
+      {
+        "date": "2011-10-06",
+        "revenue": 60258.53,
+        "orders": 116
+      },
+      {
+        "date": "2011-10-07",
+        "revenue": 49089.47,
+        "orders": 85
+      },
+      {
+        "date": "2011-10-09",
+        "revenue": 12215.51,
+        "orders": 38
+      },
+      {
+        "date": "2011-10-10",
+        "revenue": 42962.8,
+        "orders": 90
+      },
+      {
+        "date": "2011-10-11",
+        "revenue": 46401.14,
+        "orders": 78
+      },
+      {
+        "date": "2011-10-12",
+        "revenue": 27655.2,
+        "orders": 82
+      },
+      {
+        "date": "2011-10-13",
+        "revenue": 32850.25,
+        "orders": 74
+      },
+      {
+        "date": "2011-10-14",
+        "revenue": 32071.62,
+        "orders": 70
+      },
+      {
+        "date": "2011-10-16",
+        "revenue": 21767.94,
+        "orders": 35
+      },
+      {
+        "date": "2011-10-17",
+        "revenue": 46868.65,
+        "orders": 85
+      },
+      {
+        "date": "2011-10-18",
+        "revenue": 37248.16,
+        "orders": 77
+      },
+      {
+        "date": "2011-10-19",
+        "revenue": 37227.88,
+        "orders": 77
+      },
+      {
+        "date": "2011-10-20",
+        "revenue": 60910.3,
+        "orders": 86
+      },
+      {
+        "date": "2011-10-21",
+        "revenue": 60364.01,
+        "orders": 62
+      },
+      {
+        "date": "2011-10-23",
+        "revenue": 12156.57,
+        "orders": 42
+      },
+      {
+        "date": "2011-10-24",
+        "revenue": 38897.89,
+        "orders": 73
+      },
+      {
+        "date": "2011-10-25",
+        "revenue": 36113.86,
+        "orders": 72
+      },
+      {
+        "date": "2011-10-26",
+        "revenue": 34105.36,
+        "orders": 92
+      },
+      {
+        "date": "2011-10-27",
+        "revenue": 55747.2,
+        "orders": 104
+      },
+      {
+        "date": "2011-10-28",
+        "revenue": 37194.58,
+        "orders": 65
+      },
+      {
+        "date": "2011-10-30",
+        "revenue": 34397.95,
+        "orders": 96
+      },
+      {
+        "date": "2011-10-31",
+        "revenue": 33006.87,
+        "orders": 63
+      },
+      {
+        "date": "2011-11-01",
+        "revenue": 29069.56,
+        "orders": 76
+      },
+      {
+        "date": "2011-11-02",
+        "revenue": 38536.44,
+        "orders": 83
+      },
+      {
+        "date": "2011-11-03",
+        "revenue": 60536.09,
+        "orders": 100
+      },
+      {
+        "date": "2011-11-04",
+        "revenue": 55716.47,
+        "orders": 87
+      },
+      {
+        "date": "2011-11-06",
+        "revenue": 42508.59,
+        "orders": 101
+      },
+      {
+        "date": "2011-11-07",
+        "revenue": 28602.73,
+        "orders": 90
+      },
+      {
+        "date": "2011-11-08",
+        "revenue": 38151.91,
+        "orders": 99
+      },
+      {
+        "date": "2011-11-09",
+        "revenue": 60704.58,
+        "orders": 118
+      },
+      {
+        "date": "2011-11-10",
+        "revenue": 70373.03,
+        "orders": 125
+      },
+      {
+        "date": "2011-11-11",
+        "revenue": 36932.07,
+        "orders": 93
+      },
+      {
+        "date": "2011-11-13",
+        "revenue": 28416.01,
+        "orders": 83
+      },
+      {
+        "date": "2011-11-14",
+        "revenue": 58595.22,
+        "orders": 104
+      },
+      {
+        "date": "2011-11-15",
+        "revenue": 47535.51,
+        "orders": 104
+      },
+      {
+        "date": "2011-11-16",
+        "revenue": 48154.12,
+        "orders": 124
+      },
+      {
+        "date": "2011-11-17",
+        "revenue": 55683.49,
+        "orders": 136
+      },
+      {
+        "date": "2011-11-18",
+        "revenue": 36606.25,
+        "orders": 103
+      },
+      {
+        "date": "2011-11-20",
+        "revenue": 29642.39,
+        "orders": 98
+      },
+      {
+        "date": "2011-11-21",
+        "revenue": 45202.01,
+        "orders": 96
+      },
+      {
+        "date": "2011-11-22",
+        "revenue": 49438.55,
+        "orders": 130
+      },
+      {
+        "date": "2011-11-23",
+        "revenue": 71722.75,
+        "orders": 130
+      },
+      {
+        "date": "2011-11-24",
+        "revenue": 38359.69,
+        "orders": 109
+      },
+      {
+        "date": "2011-11-25",
+        "revenue": 26542.33,
+        "orders": 73
+      },
+      {
+        "date": "2011-11-27",
+        "revenue": 16969.25,
+        "orders": 56
+      },
+      {
+        "date": "2011-11-28",
+        "revenue": 51632.21,
+        "orders": 114
+      },
+      {
+        "date": "2011-11-29",
+        "revenue": 48640.57,
+        "orders": 126
+      },
+      {
+        "date": "2011-11-30",
+        "revenue": 41396.79,
+        "orders": 99
+      },
+      {
+        "date": "2011-12-01",
+        "revenue": 44405.37,
+        "orders": 118
+      },
+      {
+        "date": "2011-12-02",
+        "revenue": 44526.1,
+        "orders": 114
+      },
+      {
+        "date": "2011-12-04",
+        "revenue": 20232.0,
+        "orders": 62
+      },
+      {
+        "date": "2011-12-05",
+        "revenue": 58081.09,
+        "orders": 116
+      },
+      {
+        "date": "2011-12-06",
+        "revenue": 45989.66,
+        "orders": 110
+      },
+      {
+        "date": "2011-12-07",
+        "revenue": 69230.6,
+        "orders": 104
+      },
+      {
+        "date": "2011-12-08",
+        "revenue": 50395.96,
+        "orders": 113
+      },
+      {
+        "date": "2011-12-09",
+        "revenue": 184347.66,
+        "orders": 41
+      }
+    ]
+  },
+  "preview": {
+    "columns": [
+      "date",
+      "revenue",
+      "orders"
+    ],
+    "rows": [
+      {
+        "date": "2011-11-29",
+        "revenue": 48640.57,
+        "orders": 126
+      },
+      {
+        "date": "2011-11-30",
+        "revenue": 41396.79,
+        "orders": 99
+      },
+      {
+        "date": "2011-12-01",
+        "revenue": 44405.37,
+        "orders": 118
+      },
+      {
+        "date": "2011-12-02",
+        "revenue": 44526.1,
+        "orders": 114
+      },
+      {
+        "date": "2011-12-04",
+        "revenue": 20232.0,
+        "orders": 62
+      },
+      {
+        "date": "2011-12-05",
+        "revenue": 58081.09,
+        "orders": 116
+      },
+      {
+        "date": "2011-12-06",
+        "revenue": 45989.66,
+        "orders": 110
+      },
+      {
+        "date": "2011-12-07",
+        "revenue": 69230.6,
+        "orders": 104
+      },
+      {
+        "date": "2011-12-08",
+        "revenue": 50395.96,
+        "orders": 113
+      },
+      {
+        "date": "2011-12-09",
+        "revenue": 184347.66,
+        "orders": 41
+      }
+    ]
+  },
+  "outputs": {
+    "by_day": "docs/results/out-timeagg/by_day",
+    "by_hour": "docs/results/out-timeagg/by_hour",
+    "by_weekday": "docs/results/out-timeagg/by_weekday",
+    "by_month": "docs/results/out-timeagg/by_month",
+    "by_country": "docs/results/out-timeagg/by_country"
+  },
+  "timings": {
+    "read": 4.063,
+    "aggregate": 0.278,
+    "collect": 18.308,
+    "write": 15.139
+  },
+  "app_id": "local-1798094299723",
+  "spark_master": "local[2]",
+  "wall_seconds": 39.393,
+  "finished_at": "2026-12-24T08:38:58+0200"
+}

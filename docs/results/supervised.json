@@ -1,0 +1,408 @@
+{
+  "job_type": "supervised",
+  "dataset_id": null,
+  "status": "completed",
+  "started_at": "2026-12-24T08:40:40+0200",
+  "metrics": {
+    "target": "IsCancelled (invoice cancelled or returned)",
+    "algorithm": "LogisticRegression (MLlib, class-weighted)",
+    "train_rows": 747628,
+    "test_rows": 319738,
+    "positive_rate": 0.021437,
+    "auc_roc": 0.85529,
+    "auc_pr": 0.19655,
+    "accuracy": 0.97785,
+    "operating_point": {
+      "threshold": 0.5,
+      "true_positives": 477,
+      "false_positives": 635,
+      "false_negatives": 6447,
+      "precision": 0.42896,
+      "recall": 0.06889,
+      "f1": 0.11872
+    },
+    "best_f1_point": {
+      "threshold": 0.05,
+      "true_positives": 2468,
+      "false_positives": 9699,
+      "false_negatives": 4456,
+      "precision": 0.20284,
+      "recall": 0.35644,
+      "f1": 0.25855
+    },
+    "threshold_sweep": [
+      {
+        "threshold": 0.05,
+        "true_positives": 2468,
+        "false_positives": 9699,
+        "false_negatives": 4456,
+        "precision": 0.20284,
+        "recall": 0.35644,
+        "f1": 0.25855
+      },
+      {
+        "threshold": 0.1,
+        "true_positives": 1455,
+        "false_positives": 3633,
+        "false_negatives": 5469,
+        "precision": 0.28597,
+        "recall": 0.21014,
+        "f1": 0.24226
+      },
+      {
+        "threshold": 0.15,
+        "true_positives": 1113,
+        "false_positives": 2251,
+        "false_negatives": 5811,
+        "precision": 0.33086,
+        "recall": 0.16075,
+        "f1": 0.21637
+      },
+      {
+        "threshold": 0.2,
+        "true_positives": 903,
+        "false_positives": 1595,
+        "false_negatives": 6021,
+        "precision": 0.36149,
+        "recall": 0.13042,
+        "f1": 0.19168
+      },
+      {
+        "threshold": 0.25,
+        "true_positives": 776,
+        "false_positives": 1239,
+        "false_negatives": 6148,
+        "precision": 0.38511,
+        "recall": 0.11207,
+        "f1": 0.17362
+      },
+      {
+        "threshold": 0.3,
+        "true_positives": 683,
+        "false_positives": 1025,
+        "false_negatives": 6241,
+        "precision": 0.39988,
+        "recall": 0.09864,
+        "f1": 0.15825
+      },
+      {
+        "threshold": 0.35,
+        "true_positives": 618,
+        "false_positives": 892,
+        "false_negatives": 6306,
+        "precision": 0.40927,
+        "recall": 0.08925,
+        "f1": 0.14655
+      },
+      {
+        "threshold": 0.4,
+        "true_positives": 570,
+        "false_positives": 791,
+        "false_negatives": 6354,
+        "precision": 0.41881,
+        "recall": 0.08232,
+        "f1": 0.1376
+      },
+      {
+        "threshold": 0.45,
+        "true_positives": 520,
+        "false_positives": 709,
+        "false_negatives": 6404,
+        "precision": 0.42311,
+        "recall": 0.0751,
+        "f1": 0.12756
+      },
+      {
+        "threshold": 0.5,
+        "true_positives": 477,
+        "false_positives": 635,
+        "false_negatives": 6447,
+        "precision": 0.42896,
+        "recall": 0.06889,
+        "f1": 0.11872
+      },
+      {
+        "threshold": 0.55,
+        "true_positives": 446,
+        "false_positives": 536,
+        "false_negatives": 6478,
+        "precision": 0.45418,
+        "recall": 0.06441,
+        "f1": 0.11283
+      },
+      {
+        "threshold": 0.6,
+        "true_positives": 405,
+        "false_positives": 447,
+        "false_negatives": 6519,
+        "precision": 0.47535,
+        "recall": 0.05849,
+        "f1": 0.10417
+      },
+      {
+        "threshold": 0.65,
+        "true_positives": 375,
+        "false_positives": 368,
+        "false_negatives": 6549,
+        "precision": 0.50471,
+        "recall": 0.05416,
+        "f1": 0.09782
+      },
+      {
+        "threshold": 0.7,
+        "true_positives": 351,
+        "false_positives": 309,
+        "false_negatives": 6573,
+        "precision": 0.53182,
+        "recall": 0.05069,
+        "f1": 0.09256
+      },
+      {
+        "threshold": 0.75,
+        "true_positives": 319,
+        "false_positives": 257,
+        "false_negatives": 6605,
+        "precision": 0.55382,
+        "recall": 0.04607,
+        "f1": 0.08507
+      },
+      {
+        "threshold": 0.8,
+        "true_positives": 297,
+        "false_positives": 216,
+        "false_negatives": 6627,
+        "precision": 0.57895,
+        "recall": 0.04289,
+        "f1": 0.07987
+      },
+      {
+        "threshold": 0.85,
+        "true_positives": 269,
+        "false_positives": 171,
+        "false_negatives": 6655,
+        "precision": 0.61136,
+        "recall": 0.03885,
+        "f1": 0.07306
+      },
+      {
+        "threshold": 0.9,
+        "true_positives": 232,
+        "false_positives": 132,
+        "false_negatives": 6692,
+        "precision": 0.63736,
+        "recall": 0.03351,
+        "f1": 0.06367
+      },
+      {
+        "threshold": 0.95,
+        "true_positives": 197,
+        "false_positives": 105,
+        "false_negatives": 6727,
+        "precision": 0.65232,
+        "recall": 0.02845,
+        "f1": 0.05453
+      }
+    ],
+    "confusion_matrix": [
+      {
+        "label": 0,
+        "prediction": 1,
+        "count": 635
+      },
+      {
+        "label": 0,
+        "prediction": 0,
+        "count": 312179
+      },
+      {
+        "label": 1,
+        "prediction": 0,
+        "count": 6447
+      },
+      {
+        "label": 1,
+        "prediction": 1,
+        "count": 477
+      }
+    ],
+    "coefficients": [
+      {
+        "feature": "Share of this customer's earlier lines that were cancelled",
+        "column": "CustomerCancelRate",
+        "coefficient": 0.47803
+      },
+      {
+        "feature": "Share of this product's earlier lines that were cancelled",
+        "column": "StockCancelRate",
+        "coefficient": 0.41602
+      },
+      {
+        "feature": "Length of the product description",
+        "column": "DescriptionLength",
+        "coefficient": -0.27195
+      },
+      {
+        "feature": "Weekday of the order",
+        "column": "DayOfWeek",
+        "coefficient": 0.13744
+      },
+      {
+        "feature": "Bulk line (10 units or more)",
+        "column": "IsBulk",
+        "coefficient": -0.13029
+      },
+      {
+        "feature": "log(1 + unit price)",
+        "column": "LogPrice",
+        "coefficient": -0.10942
+      },
+      {
+        "feature": "Hour of the order",
+        "column": "Hour",
+        "coefficient": 0.0803
+      },
+      {
+        "feature": "log(1 + number of earlier lines of this product)",
+        "column": "StockLines",
+        "coefficient": -0.06482
+      },
+      {
+        "feature": "Month of the order",
+        "column": "Month",
+        "coefficient": -0.04626
+      },
+      {
+        "feature": "log(1 + number of earlier lines from this customer)",
+        "column": "CustomerLines",
+        "coefficient": 0.04273
+      },
+      {
+        "feature": "Absolute quantity on the line",
+        "column": "AbsQuantity",
+        "coefficient": 0.04067
+      },
+      {
+        "feature": "Unit price",
+        "column": "UnitPrice",
+        "coefficient": -0.00494
+      }
+    ],
+    "features": [
+      "AbsQuantity",
+      "UnitPrice",
+      "LogPrice",
+      "Hour",
+      "DayOfWeek",
+      "Month",
+      "DescriptionLength",
+      "IsBulk",
+      "CustomerCancelRate",
+      "StockCancelRate",
+      "CustomerLines",
+      "StockLines"
+    ],
+    "hyperparameters": {
+      "max_iter": 40,
+      "reg_param": 0.01,
+      "train_ratio": 0.7,
+      "seed": 42
+    }
+  },
+  "preview": {
+    "columns": [
+      "invoice",
+      "stock_code",
+      "actual",
+      "predicted",
+      "probability"
+    ],
+    "rows": [
+      {
+        "invoice": "571909",
+        "stock_code": "16048",
+        "actual": 0,
+        "predicted": 0,
+        "probability": 0.0126
+      },
+      {
+        "invoice": "560828",
+        "stock_code": "81952B",
+        "actual": 0,
+        "predicted": 0,
+        "probability": 0.0158
+      },
+      {
+        "invoice": "556671",
+        "stock_code": "21986",
+        "actual": 0,
+        "predicted": 0,
+        "probability": 0.0121
+      },
+      {
+        "invoice": "529818",
+        "stock_code": "21144",
+        "actual": 0,
+        "predicted": 0,
+        "probability": 0.0154
+      },
+      {
+        "invoice": "576326",
+        "stock_code": "35819B",
+        "actual": 0,
+        "predicted": 0,
+        "probability": 0.0129
+      },
+      {
+        "invoice": "570818",
+        "stock_code": "85071D",
+        "actual": 0,
+        "predicted": 0,
+        "probability": 0.0142
+      },
+      {
+        "invoice": "572668",
+        "stock_code": "22402",
+        "actual": 0,
+        "predicted": 0,
+        "probability": 0.0093
+      },
+      {
+        "invoice": "580956",
+        "stock_code": "21986",
+        "actual": 0,
+        "predicted": 0,
+        "probability": 0.0113
+      },
+      {
+        "invoice": "576326",
+        "stock_code": "47593B",
+        "actual": 0,
+        "predicted": 0,
+        "probability": 0.0143
+      },
+      {
+        "invoice": "561020",
+        "stock_code": "21163",
+        "actual": 0,
+        "predicted": 0,
+        "probability": 0.0157
+      }
+    ]
+  },
+  "outputs": {
+    "predictions": "docs/results/out-supervised/predictions"
+  },
+  "timings": {
+    "prepare": 5.77,
+    "split": 44.564,
+    "class_balance": 0.579,
+    "fit": 14.254,
+    "evaluate": 17.303,
+    "coefficients": 0.023,
+    "write_predictions": 5.399
+  },
+  "app_id": "local-1798094441846",
+  "spark_master": "local[2]",
+  "wall_seconds": 89.93,
+  "finished_at": "2026-12-24T08:42:10+0200"
+}

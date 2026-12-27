@@ -1,0 +1,27 @@
+
+digraph G {
+  // Names are the ones used in the code. Tables and modules carry a stereotype because they are not Python classes.
+  rankdir=TB; nodesep=0.35; ranksep=0.55;
+  node [shape=record, fontname="Helvetica", fontsize=10, style="filled", fillcolor="#eef3f9", color="#3b6ea5"];
+  edge [color="#3b6ea5", arrowhead=vee, fontname="Helvetica", fontsize=9, labeldistance=1.8];
+  App [label="{\<\<module\>\>\napp.py|+create_app(settings) : Flask\l}"];
+  Validate [label="{\<\<module\>\>\nvalidate.py|SUPPORTED : dict\l|+detect_format(filename)\l+validate(path, filename, max_mb)\l}"];
+  Runner [label="{JobRunner|settings : Settings\lstorage : Storage\ldb : Database\lspark_submit : str\l|+submit(job_type, dataset_id, params, created_by)\l+wait(job_id, timeout)\l}"];
+  Settings [label="{\<\<dataclass\>\>\nSettings|storage_backend : str\lspark_master : str\lmax_concurrent_jobs : int\l|+ensure_dirs()\l}"];
+  Database [label="{Database|path : str\l|+add_dataset()\l+update_dataset()\l+add_job()\l+update_job()\l+add_event()\l+list_jobs()\l}"];
+  Storage [label="{\<\<interface\>\>\nStorage|backend : str\l|+save_file(local_path, key)\l+fetch_to(key, dest)\l+list_keys(prefix)\l+spark_uri(key)\l+key_from_uri(uri)\l}"];
+  Local [label="{LocalStorage|root : Path\l}"];
+  S3 [label="{S3Storage\n(written, not run)|bucket : str\lprefix : str\l}", style="filled,dashed", fillcolor="#f4f4f4", color="#8a8a8a", fontcolor="#555555"];
+  Datasets [label="{\<\<SQLite table\>\>\ndatasets|id, name, fmt\lstorage_key, rows, cols\lstage, parent_id\l}"];
+  Jobs [label="{\<\<SQLite table\>\>\njobs|id, dataset_id, job_type\lparams, state, error\lstarted_at, finished_at\lmetrics, log_path\l}"];
+  Events [label="{\<\<SQLite table\>\>\njob_events|job_id, ts\lstate, message\l}"];
+  RunJob [label="{\<\<module\>\>\njobs/run_job.py|JOB_MODULES : dict\l|+main(argv)\l}"];
+  Ctx [label="{\<\<dataclass\>\>\nJobContext|spark : SparkSession\linput_uri, output_uri : str\lparams, timings : dict\l|+mark(name, started)\l}"];
+  Task [label="{\<\<six modules\>\>\nprofiling, prep, supervised,\nkmeans, fpgrowth, timeagg|+run(ctx) : dict\l}"];
+  App -> Validate [label=" calls", style=dashed]; App -> Runner [label=" creates"]; App -> Database [label=" creates"];
+  Runner -> Settings; Runner -> Storage; Runner -> Database;
+  Runner -> RunJob [label=" spark-submit", style=dashed];
+  RunJob -> Ctx [label=" creates", style=dashed]; RunJob -> Task [label=" calls run", style=dashed];
+  Storage -> Local [dir=back, arrowtail=empty]; Storage -> S3 [dir=back, arrowtail=empty, color="#8a8a8a", style=dashed];
+  Database -> Datasets [label=" stores"]; Database -> Jobs [label=" stores"]; Database -> Events [label=" stores"];
+}

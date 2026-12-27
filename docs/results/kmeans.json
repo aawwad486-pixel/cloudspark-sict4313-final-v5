@@ -1,0 +1,200 @@
+{
+  "job_type": "kmeans",
+  "dataset_id": null,
+  "status": "completed",
+  "started_at": "2026-12-24T08:39:00+0200",
+  "metrics": {
+    "algorithm": "KMeans (MLlib) on scaled RFM features",
+    "k": 4,
+    "customers": 5878,
+    "silhouette": 0.5602,
+    "clusters": [
+      {
+        "cluster": 0,
+        "customers": 2068,
+        "share": 0.3518,
+        "avg_recency_days": 454.8,
+        "avg_orders": 2.1,
+        "avg_monetary": 721.5,
+        "total_monetary": 1492055.88,
+        "avg_lines": 40.1
+      },
+      {
+        "cluster": 1,
+        "customers": 3801,
+        "share": 0.6466,
+        "avg_recency_days": 63.2,
+        "avg_orders": 8.0,
+        "avg_monetary": 3627.29,
+        "total_monetary": 13787328.94,
+        "avg_lines": 169.3
+      },
+      {
+        "cluster": 2,
+        "customers": 3,
+        "share": 0.0005,
+        "avg_recency_days": 3.3,
+        "avg_orders": 150.7,
+        "avg_monetary": 474342.39,
+        "total_monetary": 1423027.18,
+        "avg_lines": 2975.7
+      },
+      {
+        "cluster": 3,
+        "customers": 6,
+        "share": 0.001,
+        "avg_recency_days": 0.8,
+        "avg_orders": 258.0,
+        "avg_monetary": 111973.4,
+        "total_monetary": 671840.4,
+        "avg_lines": 7346.2
+      }
+    ],
+    "centers": [
+      {
+        "cluster": 0,
+        "scaled_center": [
+          1.2132,
+          -0.3189,
+          -0.1547,
+          -0.2704
+        ]
+      },
+      {
+        "cluster": 1,
+        "scaled_center": [
+          -0.6578,
+          0.1342,
+          0.0465,
+          0.1073
+        ]
+      },
+      {
+        "cluster": 2,
+        "scaled_center": [
+          -0.9435,
+          11.0979,
+          32.6438,
+          8.3084
+        ]
+      },
+      {
+        "cluster": 3,
+        "scaled_center": [
+          -0.9555,
+          19.3484,
+          7.5495,
+          21.0806
+        ]
+      }
+    ],
+    "features": [
+      "Recency",
+      "Frequency",
+      "Monetary",
+      "Lines"
+    ],
+    "hyperparameters": {
+      "k": 4,
+      "seed": 42,
+      "max_iter": 40
+    },
+    "snapshot_date": "2011-12-09 12:50:00",
+    "total_monetary": 17374252.4
+  },
+  "preview": {
+    "columns": [
+      "customer",
+      "cluster",
+      "recency_days",
+      "orders",
+      "monetary"
+    ],
+    "rows": [
+      {
+        "customer": "18102",
+        "cluster": 2,
+        "recency_days": 0,
+        "orders": 145,
+        "monetary": 580987.04
+      },
+      {
+        "customer": "14646",
+        "cluster": 2,
+        "recency_days": 1,
+        "orders": 151,
+        "monetary": 528602.52
+      },
+      {
+        "customer": "14156",
+        "cluster": 2,
+        "recency_days": 9,
+        "orders": 156,
+        "monetary": 313437.62
+      },
+      {
+        "customer": "14911",
+        "cluster": 3,
+        "recency_days": 1,
+        "orders": 398,
+        "monetary": 291420.81
+      },
+      {
+        "customer": "17450",
+        "cluster": 1,
+        "recency_days": 8,
+        "orders": 51,
+        "monetary": 244784.25
+      },
+      {
+        "customer": "13694",
+        "cluster": 1,
+        "recency_days": 3,
+        "orders": 143,
+        "monetary": 195640.69
+      },
+      {
+        "customer": "17511",
+        "cluster": 1,
+        "recency_days": 2,
+        "orders": 60,
+        "monetary": 172132.87
+      },
+      {
+        "customer": "16446",
+        "cluster": 1,
+        "recency_days": 0,
+        "orders": 2,
+        "monetary": 168472.5
+      },
+      {
+        "customer": "16684",
+        "cluster": 1,
+        "recency_days": 4,
+        "orders": 55,
+        "monetary": 147142.77
+      },
+      {
+        "customer": "12415",
+        "cluster": 1,
+        "recency_days": 24,
+        "orders": 28,
+        "monetary": 144458.37
+      }
+    ]
+  },
+  "outputs": {
+    "assignments": "docs/results/out-kmeans/assignments"
+  },
+  "timings": {
+    "read": 3.907,
+    "aggregate": 8.381,
+    "cluster": 14.819,
+    "profile": 6.313,
+    "write": 3.084
+  },
+  "app_id": "local-1798094341848",
+  "spark_master": "local[2]",
+  "wall_seconds": 40.355,
+  "finished_at": "2026-12-24T08:39:41+0200"
+}
